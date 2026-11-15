@@ -19,6 +19,28 @@
       el.hidden = false;
     }
   });
+  var root = document.documentElement;
+  var tb = document.querySelector('.theme-btn');
+  function isDark() {
+    var t = root.getAttribute('data-theme');
+    if (t) return t === 'dark';
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+  function label() { if (tb) tb.setAttribute('aria-label', isDark() ? 'Switch to light theme' : 'Switch to dark theme'); }
+  var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  if (mq) {
+    if (mq.addEventListener) mq.addEventListener('change', label);
+    else if (mq.addListener) mq.addListener(label);
+  }
+  if (tb) {
+    label();
+    tb.addEventListener('click', function () {
+      var next = isDark() ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      label();
+    });
+  }
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 })();

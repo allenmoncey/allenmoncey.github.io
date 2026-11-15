@@ -16,17 +16,27 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#16202a">
+<meta name="color-scheme" content="light dark">
+<meta name="text-scale" content="scale">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f6f2">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e141a">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
 <link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
 <nav class="wrap nav" aria-label="Main">
 <a class="brand" href="index.html">Allen M. Varghese<span>.</span></a>
-<button class="menu-btn" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+<div class="nav-right">
 <ul class="navlinks" id="navlinks"><li><a href="index.html">Work</a></li><li><a href="about.html">About</a></li><li><a href="index.html#publications">Publications</a></li><li><a href="resume.html" aria-current="page">Resume</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+<button class="theme-btn" type="button" aria-label="Switch to dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+</div>
 </nav>
 </header>
 <main id="main" class="wrap">
@@ -34,7 +44,7 @@
 <div class="actions no-print" style="margin:0 0 28px"><a class="btn primary" href="Allen_Moncey_Varghese_Resume.pdf" download>Download PDF</a></div>
 <h1>Allen Moncey Varghese</h1>
 <p class="sub">Smart Manufacturing · Machine Learning · Digital Twins · Process Engineering<br>Tempe, AZ · <a href="mailto:allen.moncey@gmail.com">allen.moncey@gmail.com</a> · <a href="https://www.linkedin.com/in/allen-moncey-varghese-35aa01119">linkedin.com/in/allen-moncey-varghese-35aa01119</a> · <a href="https://scholar.google.com/citations?user=68sjyZgAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://allenmoncey.github.io/">allenmoncey.github.io</a></p>
-<p style="font-size:15px">Manufacturing Engineering Ph.D. candidate (ASU, 4.0 GPA, expected 2027) who builds AI systems for real factories: deep learning on high-frequency machine sensor data, computer-vision quality inspection, digital twins in Unreal Engine and NVIDIA Omniverse, and hands-on metal additive manufacturing with a robot-mounted Meltio DED head. Combines industrial engineering training (DOE, SPC, Lean Six Sigma Green Belt) with production experience that cut cycle time 25% across 15 projects.</p>
+<p style="font-size:0.9375rem">Manufacturing Engineering Ph.D. candidate (ASU, 4.0 GPA, expected 2027) who builds AI systems for real factories: deep learning on high-frequency machine sensor data, computer-vision quality inspection, digital twins in Unreal Engine and NVIDIA Omniverse, and hands-on metal additive manufacturing with a robot-mounted Meltio DED head. Combines industrial engineering training (DOE, SPC, Lean Six Sigma Green Belt) with production experience that cut cycle time 25% across 15 projects.</p>
 
 <h2>Education</h2>
 <div class="row"><h3>Ph.D., Manufacturing Engineering</h3><span class="sub">Aug 2023 – Present</span></div>
@@ -97,7 +107,7 @@
 
 <h2>Honors &amp; Certifications</h2>
 <ul>
-<li>Fulton Fellows Fellowship: full Ph.D. tuition + 4-year research stipend, ASU (2023–2027) · University Graduate Fellowship, ASU (2026–2027)</li>
+<li>Fulton Fellowship: competitive four-year Ph.D. award (stipend, tuition and health insurance), Ira A. Fulton Schools of Engineering, ASU (2023–2027) · University Graduate Fellowship, ASU (2026–2027)</li>
 <li>NSF Travel Award, NAMRC 53 (2025) · Engineering Graduate Fellowship, Ira A. Fulton Schools of Engineering (2020–21)</li>
 <li>Lean Six Sigma Green Belt, KPMG India</li>
 </ul>

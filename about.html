@@ -16,17 +16,27 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#16202a">
+<meta name="color-scheme" content="light dark">
+<meta name="text-scale" content="scale">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f6f2">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e141a">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
 <link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
 <nav class="wrap nav" aria-label="Main">
 <a class="brand" href="index.html">Allen M. Varghese<span>.</span></a>
-<button class="menu-btn" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+<div class="nav-right">
 <ul class="navlinks" id="navlinks"><li><a href="index.html">Work</a></li><li><a href="about.html" aria-current="page">About</a></li><li><a href="index.html#publications">Publications</a></li><li><a href="resume.html">Resume</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+<button class="theme-btn" type="button" aria-label="Switch to dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+</div>
 </nav>
 </header>
 <main id="main">
@@ -68,9 +78,9 @@
 <div class="two">
 <div><p class="eyebrow">Education</p><h2 id="edu-h">Degrees</h2></div>
 <ol class="timeline">
-<li><span class="when">2023 – 2027 (expected)</span><h3>Ph.D., Manufacturing Engineering</h3><p class="org">Arizona State University · GPA 4.0/4.0 · Fulton Fellow</p><p class="muted" style="font-size:15px">AI-driven manufacturing systems, digital twins and generative models for process monitoring. Coursework includes AI in Additive Manufacturing and Digital Twin–Based Engineering Simulations.</p></li>
-<li><span class="when">2020 – 2022</span><h3>M.S., Industrial Engineering (Industrial Statistics)</h3><p class="org">Arizona State University · GPA 3.78/4.0</p><p class="muted" style="font-size:15px">Statistical learning, regression, design of experiments, advanced quality control, stochastic simulation, supply chain analytics.</p></li>
-<li><span class="when">2015 – 2019</span><h3>B.Tech., Mechanical Engineering</h3><p class="org">Vellore Institute of Technology, India</p><p class="muted" style="font-size:15px">Manufacturing processes, machining and metrology, lean enterprises, operations research. Capstone: injector nozzle design with cavitation analysis.</p></li>
+<li><span class="when">2023 – 2027 (expected)</span><h3>Ph.D., Manufacturing Engineering</h3><p class="org">Arizona State University · GPA 4.0/4.0 · Fulton Fellow · PhD candidate since April 2026</p><p class="muted" style="font-size:0.9375rem">AI-driven manufacturing systems, digital twins and generative models for process monitoring. Coursework includes AI in Additive Manufacturing and Digital Twin–Based Engineering Simulations.</p></li>
+<li><span class="when">2020 – 2022</span><h3>M.S., Industrial Engineering (Industrial Statistics)</h3><p class="org">Arizona State University · GPA 3.78/4.0</p><p class="muted" style="font-size:0.9375rem">Statistical learning, regression, design of experiments, advanced quality control, stochastic simulation, supply chain analytics.</p></li>
+<li><span class="when">2015 – 2019</span><h3>B.Tech., Mechanical Engineering</h3><p class="org">Vellore Institute of Technology, India</p><p class="muted" style="font-size:0.9375rem">Manufacturing processes, machining and metrology, lean enterprises, operations research. Capstone: injector nozzle design with cavitation analysis.</p></li>
 </ol>
 </div>
 </section>
@@ -95,7 +105,7 @@
 <div class="two">
 <div><p class="eyebrow">Recognition</p><h2 id="hon-h">Honors &amp; certifications</h2></div>
 <ul>
-<li><strong>Fulton Fellows Fellowship</strong>: full PhD tuition and 4-year research stipend, ASU (2023–2027)</li>
+<li><strong>Fulton Fellowship</strong>, Ira A. Fulton Schools of Engineering: competitive four-year PhD award (stipend, tuition and health insurance), nominated by the School of Manufacturing Systems and Networks faculty (2023–2027)</li>
 <li><strong>University Graduate Fellowship</strong>, ASU (2026–2027)</li>
 <li><strong>NSF Travel Award</strong> for presenting at NAMRC 53 (2025)</li>
 <li><strong>Graduate College Travel Award</strong>, ASU (2024–25)</li>

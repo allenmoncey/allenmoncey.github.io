@@ -16,41 +16,56 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#16202a">
+<meta name="color-scheme" content="light dark">
+<meta name="text-scale" content="scale">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f6f2">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e141a">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
 <link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
 <nav class="wrap nav" aria-label="Main">
 <a class="brand" href="index.html">Allen M. Varghese<span>.</span></a>
-<button class="menu-btn" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+<div class="nav-right">
 <ul class="navlinks" id="navlinks"><li><a href="index.html" aria-current="page">Work</a></li><li><a href="about.html">About</a></li><li><a href="index.html#publications">Publications</a></li><li><a href="resume.html">Resume</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+<button class="theme-btn" type="button" aria-label="Switch to dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+</div>
 </nav>
 </header>
 <main id="main">
 <div class="wrap">
-<section class="hero" aria-labelledby="hero-h">
-<div>
-<p class="eyebrow">Manufacturing engineer · PhD candidate, ASU</p>
-<h1 id="hero-h">I build AI that keeps up with real machines.</h1>
-<p class="lead">I&rsquo;m Allen Moncey Varghese. I compress and model high-frequency machine sensor data for digital twins, build vision inspection for industry, and run robotic metal additive manufacturing, with a production engineer&rsquo;s eye for cycle time and delivery.</p>
+<section class="hero-panel" aria-labelledby="hero-h">
+<div class="hero-text">
+<p class="eyebrow">Digital twins · Manufacturing AI</p>
+<h1 id="hero-h">Allen Moncey Varghese</h1>
+<p class="tagline">I keep machines and their digital twins in sync, using the real sensor data the shop floor produces.</p>
+<p class="areas">Machine sensor &amp; audio AI · Edge-constrained digital twins · Vision inspection · Robotic metal 3D printing (DED) · Industrial statistics &amp; DOE</p>
 <div class="actions">
 <a class="btn primary" href="#work">See my work</a>
 <a class="btn" href="Allen_Moncey_Varghese_Resume.pdf" download>Download resume</a>
-<a class="btn" href="mailto:allen.moncey@gmail.com">Email me</a>
 </div>
 </div>
-<aside class="hero-card" aria-label="At a glance">
-<p class="eyebrow">At a glance</p>
-<dl>
-<div><dt>Now</dt><dd>PhD, Manufacturing Engineering, Arizona State University (4.0 GPA, expected 2027)</dd></div>
-<div><dt>Focus</dt><dd>AI for machine sensor data · Digital twins · Vision inspection · Metal 3D printing (DED)</dd></div>
-<div><dt>Before</dt><dd>MS Industrial Engineering (ASU) · BTech Mechanical (VIT) · Production &amp; operations engineer</dd></div>
-<div><dt>Looking for</dt><dd>Full-time roles from 2027, US-wide</dd></div>
-</dl>
-</aside>
+<div class="hero-id">
+<div class="portrait"><img src="images/allen-headshot.jpg" width="480" height="480" alt="Allen Moncey Varghese" decoding="async" fetchpriority="high"></div>
+<p class="id-cap">PhD candidate, Manufacturing Engineering<br>Arizona State University</p>
+<ul class="icon-links">
+<li><a href="https://www.linkedin.com/in/allen-moncey-varghese-35aa01119" rel="me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM3 8.5h3V21H3zM9 8.5h2.9v1.7h.1c.4-.8 1.4-1.9 3.1-1.9 3.3 0 3.9 2.2 3.9 5V21h-3v-6.9c0-1.5 0-3.5-2.1-3.5s-2.5 1.6-2.5 3.4V21H9z"/></svg>LinkedIn</a></li>
+<li><a href="https://scholar.google.com/citations?user=68sjyZgAAAAJ&amp;hl=en" rel="me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1.5 10.5 5 13v4.5c0 .5 3 3 7 3s7-2.5 7-3V13l3.5-2.5zm0 13.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></svg>Scholar</a></li>
+<li><a href="https://github.com/allenmoncey" rel="me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7 3.6 3.6 0 0 1 .1-2.7s.8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>GitHub</a></li>
+<li><a href="mailto:allen.moncey@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.6L4 7.2V17h16V7.2z"/></svg>Email</a></li>
+</ul>
+</div>
+<svg class="sync-wave" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path class="w-machine" d="M0 40 C60 10 90 70 150 40 S240 12 300 40 360 66 420 40 510 8 570 40 660 72 720 40 810 14 870 40 960 66 1020 40 1110 12 1200 40"/><path class="w-twin" d="M0 44 C60 16 90 66 150 44 S240 18 300 44 360 62 420 44 510 14 570 44 660 68 720 44 810 20 870 44 960 62 1020 44 1110 18 1200 44"/></svg>
+</section>
+<section class="bio" aria-label="About me">
+<p>I&rsquo;m a Manufacturing Engineering PhD candidate at Arizona State University (4.0 GPA, expected 2027), advised by Dr. Binil Starly and Dr. Ashif Iquebal. My research compresses and models high-frequency machine sensor data so digital twins can run on real factory networks and low-cost sensors. I also build camera-based quality inspection with industry partners and run a robotic metal 3D printing cell. Before my PhD I was a production and operations engineer, so I measure results the way a plant does: cycle time, on-time delivery and scrap. I&rsquo;m looking for full-time roles in the US from 2027. <a href="about.html">More about me →</a></p>
 </section>
 <div class="stats" role="list" aria-label="Highlights">
 <div class="stat" role="listitem"><strong>22×</strong><span>less data per sensor: my AI model rebuilds full 22 kHz machine audio from a low-cost 1 kHz sensor</span></div>
@@ -60,7 +75,29 @@
 </div>
 </div>
 
-<section class="section wrap" id="work" aria-labelledby="work-h" style="margin-top:56px">
+<section class="section wrap" id="news" aria-labelledby="news-h" style="margin-top:56px">
+<div class="section-head"><div><p class="eyebrow">News</p><h2 id="news-h">Recent milestones</h2></div></div>
+<ol class="news">
+<li><time>Jun 2026</time><p>Presented our paper on <a href="sensor-codec.html">sending machine sensor data to digital twins as compact tokens over limited networks and edge hardware</a> at NAMRC 54 / MSEC 2026, Penn State University. Published in <em>Manufacturing Letters</em>.</p></li>
+<li><time>May 2026</time><p>Awarded the University Graduate Fellowship, Arizona State University (2026–27).</p></li>
+<li><time>Apr 2026</time><p>Passed my PhD candidacy exam and became a PhD candidate in the School of Manufacturing Systems and Networks at Arizona State University.</p></li>
+<li><time>Jun 2025</time><p>Presented at NAMRC 53 / MSEC 2025 in Greenville, South Carolina, with an NSF Travel Award: our paper and <a href="msec-2025-audio-autoencoder-poster.pdf">poster</a> on <a href="audio-autoencoder.html">a complex-valued autoencoder that generates CNC machine audio</a> (published in <em>Manufacturing Letters</em>), and a talk on <a href="tooth-inspection.html">vision-based monitoring of bandsaw teeth</a> with The M.K. Morse Company.</p></li>
+<li><time>Aug 2023</time><p>Started my PhD in Manufacturing Engineering at Arizona State University, working with Dr. Binil Starly and Dr. Ashif Iquebal.</p></li>
+<li><time>Apr 2023</time><p>Awarded a Fulton Fellowship by the Ira A. Fulton Schools of Engineering: a competitive award for top incoming PhD students, nominated by the School of Manufacturing Systems and Networks faculty. It funds four years of my PhD (stipend, tuition and health insurance).</p></li>
+<li><time>Aug 2022</time><p>Completed my M.S. in Industrial Engineering (Industrial Statistics) at Arizona State University, with a thesis on multi-variant epidemic testing models.</p></li>
+</ol>
+</section>
+
+<section class="section wrap" id="lab" aria-labelledby="lab-h">
+<div class="section-head"><div><p class="eyebrow">In the lab</p><h2 id="lab-h">Hands-on hardware</h2></div><p>The machines and rigs behind the data: where the sensor signals, images and printed parts come from.</p></div>
+<div class="gallery">
+<figure class="g-item"><div class="g-media"><img src="images/meltio-fanuc-cell.jpg" width="723" height="639" alt="Yellow FANUC R-1000iA/80F robot carrying a Meltio wire-laser deposition head over a yellow two-axis positioner in the lab." loading="lazy" decoding="async"></div><figcaption><strong>Metal 3D printing cell</strong><span>Meltio wire-laser DED head on a FANUC R-1000iA/80F with a 2-axis positioner. <a href="meltio-robotics.html">Project →</a></span><small>Photo: NAMRC 54 presentation (2026).</small></figcaption></figure>
+<figure class="g-item"><div class="g-media"><img src="images/pocketnc-setup.jpg" width="1042" height="480" alt="Pocket NC desktop CNC inside its enclosure, with the microphone, milling head, wood work piece and base plate labeled." loading="lazy" decoding="async"></div><figcaption><strong>CNC audio rig</strong><span>Desktop CNC mill with a microphone in the enclosure, used to record my 4-hour machining-audio dataset. <a href="machining-doe.html">Project →</a></span><small>Figure 5, Varghese, Starly &amp; Iquebal, <a href="https://doi.org/10.1016/j.mfglet.2025.06.166"><em>Manufacturing Letters</em> 44 (2025)</a>, CC BY-NC-ND 4.0.</small></figcaption></figure>
+<figure class="g-item"><div class="g-media"><img src="images/bandsaw-inspection-setup.jpg" width="1600" height="673" alt="Inspection rig with a monochrome camera and telecentric lens above a bandsaw blade, with a bar light and a back light." loading="lazy" decoding="async"></div><figcaption><strong>Vision inspection rig</strong><span>Telecentric camera and lighting for scoring bandsaw teeth, built with The M.K. Morse Company. <a href="tooth-inspection.html">Project →</a></span><small>Slide: NAMRC 53 presentation (2025).</small></figcaption></figure>
+</div>
+</section>
+
+<section class="section wrap" id="work" aria-labelledby="work-h">
 <div class="section-head">
 <div><p class="eyebrow">Selected work</p><h2 id="work-h">Projects</h2></div>
 <p>From sensor-data models to the metal deposition cell: what each project solved, how, and what came out of it.</p>
@@ -122,7 +159,7 @@
 <section class="section wrap" id="publications" aria-labelledby="pub-h">
 <div class="section-head"><div><p class="eyebrow">Publications</p><h2 id="pub-h">Peer-reviewed work</h2></div><p><a href="https://scholar.google.com/citations?user=68sjyZgAAAAJ&amp;hl=en" rel="me">All publications and citations on Google Scholar ↗</a></p></div>
 <article class="pub"><span class="year">2026</span><div><strong><a href="https://doi.org/10.1016/j.mfglet.2026.08.060">Vector quantization of complex sensor data in limited network bandwidth and edge hardware constrained digital twins</a></strong><p><b>Varghese, A.</b>, Starly, B., &amp; Iquebal, A. · <em>Manufacturing Letters</em> 49, 1550–1561 · NAMRC 54</p></div></article>
-<article class="pub"><span class="year">2025</span><div><strong><a href="https://doi.org/10.1016/j.mfglet.2025.06.166">Complex value autoencoder for machinery audio generation</a></strong><p><b>Varghese, A.</b>, Starly, B., &amp; Iquebal, A. · <em>Manufacturing Letters</em> 44, 1468–1478 · NAMRC 53</p></div></article>
+<article class="pub"><span class="year">2025</span><div><strong><a href="https://doi.org/10.1016/j.mfglet.2025.06.166">Complex value autoencoder for machinery audio generation</a></strong><p><b>Varghese, A.</b>, Starly, B., &amp; Iquebal, A. · <em>Manufacturing Letters</em> 44, 1468–1478 · NAMRC 53 · <a href="msec-2025-audio-autoencoder-poster.pdf">Poster (PDF)</a></p></div></article>
 <article class="pub"><span class="year">2025</span><div><strong><a href="tooth-inspection.html">AI-driven vision-based monitoring system for quality inspection of cutting tools</a></strong><p><b>Varghese, A.</b>, Iquebal, A., Tarr, J., &amp; Rakurty, C. S. · Presentation, NAMRC 53, with The M.K. Morse Company</p></div></article>
 <article class="pub"><span class="year">2022</span><div><strong><a href="https://doi.org/10.1145/3555310">SIRTEM: Spatially informed rapid testing for epidemic modeling and response to COVID-19</a></strong><p>Azad, F. T., Dodge, R. W., <b>Varghese, A. M.</b>, Lee, J., Pedrielli, G., Candan, K. S., &amp; Chowell-Puente, G. · <em>ACM Transactions on Spatial Algorithms and Systems</em> 8(4), 1–43</p></div></article>
 <article class="pub"><span class="year">2022</span><div><strong>Multi-variant spatially informed rapid testing for epidemic model</strong><p><b>Varghese, A. M.</b> · M.S. thesis, Arizona State University</p></div></article>
