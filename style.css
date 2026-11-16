@@ -281,3 +281,8 @@ h1,h2,h3,.tagline,.eyebrow,.stat,.news p,.g-item figcaption{overflow-wrap:break-
 
 /* numbered figures in reading order */
 .fig-n{font:600 0.75rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink);margin-right:.4em;font-size-adjust:cap-height from-font}
+
+/* open-to-work line in the hero */
+.open-to{display:flex;gap:.6em;align-items:baseline;margin:1.25rem 0 0;padding:.7em .9em;border:1px solid var(--line);border-radius:.6rem;font-size:0.9375rem;line-height:1.5;color:var(--muted)}
+.open-to strong{color:var(--ink)}
+.open-to .dot{flex:none;width:.55em;height:.55em;border-radius:50%;background:#2fbf71;box-shadow:0 0 0 .2em rgb(47 191 113 / .2);transform:translateY(-.05em)}
