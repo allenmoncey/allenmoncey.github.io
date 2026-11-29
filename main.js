@@ -1,4 +1,8 @@
 (function () {
+  // split-pages redirect
+  var moved = { '#work': 'work.html', '#publications': 'publications.html', '#news': 'news.html', '#lab': 'hardware.html' };
+  var here = location.pathname.split('/').pop();
+  if ((here === '' || here === 'index.html') && moved[location.hash]) { location.replace(moved[location.hash]); return; }
   var btn = document.querySelector('.menu-btn');
   var nav = document.getElementById('navlinks');
   if (btn && nav) {
