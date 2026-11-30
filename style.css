@@ -1,7 +1,7 @@
 :root{
   --bg:#f7f6f2;--surface:#ffffff;--ink:#15202b;--muted:#56606b;--line:#dddad2;
-  --accent:#c2410c;--accent-ink:#9a3412;--steel:#2f5d86;--dark:#111a22;--dark-ink:#e9edf0;--chip:#efede6;
-  --panel-a:#fff3e8;--panel-b:#e9f0f7;--panel-line:#ead9c8;
+  --accent:#0d9488;--accent-ink:#0f766e;--steel:#2f5d86;--dark:#111a22;--dark-ink:#e9edf0;--chip:#efede6;
+  --panel-a:#e6f6f4;--panel-b:#e9f0f7;--panel-line:#c4e3dd;
   --maxw:1120px;--radius:10px;
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,"Cascadia Mono",Consolas,Menlo,monospace;
   --display:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
@@ -10,12 +10,12 @@
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){--bg:#0e141a;--surface:#141c24;--ink:#e6eaee;--muted:#9ba7b2;--line:#25303a;
-    --accent:#fb923c;--accent-ink:#fdba74;--steel:#7fb0dc;--dark:#0a0f14;--dark-ink:#e6eaee;--chip:#1b252f;
-    --panel-a:#21170f;--panel-b:#122030;--panel-line:#2c2a28;color-scheme:dark}
+    --accent:#2dd4bf;--accent-ink:#5eead4;--steel:#7fb0dc;--dark:#0a0f14;--dark-ink:#e6eaee;--chip:#1b252f;
+    --panel-a:#0f201e;--panel-b:#122030;--panel-line:#2c2a28;color-scheme:dark}
 }
 :root[data-theme="dark"]{--bg:#0e141a;--surface:#141c24;--ink:#e6eaee;--muted:#9ba7b2;--line:#25303a;
-  --accent:#fb923c;--accent-ink:#fdba74;--steel:#7fb0dc;--dark:#0a0f14;--dark-ink:#e6eaee;--chip:#1b252f;
-  --panel-a:#21170f;--panel-b:#122030;--panel-line:#2c2a28;color-scheme:dark}
+  --accent:#2dd4bf;--accent-ink:#5eead4;--steel:#7fb0dc;--dark:#0a0f14;--dark-ink:#e6eaee;--chip:#1b252f;
+  --panel-a:#0f201e;--panel-b:#122030;--panel-line:#2c2a28;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:5rem;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
@@ -55,7 +55,7 @@ li{margin:.3em 0}
 .btn.primary:hover{background:var(--accent);border-color:var(--accent);color:#fff}
 .btn:hover{border-color:var(--accent)}
 .hero-card{background:var(--dark);color:var(--dark-ink);border-radius:var(--radius);padding:28px}
-.hero-card .eyebrow{color:#fdba74}
+.hero-card .eyebrow{color:#5eead4}
 .hero-card dl{margin:0;display:grid;gap:14px}
 .hero-card dt{font:0.75rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#9fb0bd}
 .hero-card dd{margin:2px 0 0;font-size:0.9375rem}
@@ -96,9 +96,9 @@ li{margin:.3em 0}
 .timeline ul{font-size:0.9375rem}
 
 .contact{background:var(--dark);color:var(--dark-ink);padding:64px 0;margin-top:0}
-.contact .eyebrow{color:#fdba74}
+.contact .eyebrow{color:#5eead4}
 .contact .btn{border-color:#6b7b88;color:var(--dark-ink)}
-.contact .btn:hover{border-color:#fdba74;color:#fdba74}
+.contact .btn:hover{border-color:#5eead4;color:#5eead4}
 .contact p{color:#b7c2cb;max-width:620px}
 
 .site-footer{padding:22px 0;font-size:0.875rem;color:var(--muted)}
@@ -164,7 +164,7 @@ cite{font-style:normal}
 @media print{
   .site-header,.site-footer,.contact,.no-print,.skip{display:none!important}
   body{background:#fff;color:#000;font-size:9.8pt;line-height:1.32}
-  :root{--muted:#333;--line:#bbb;--accent-ink:#9a3412}
+  :root{--muted:#333;--line:#bbb;--accent-ink:#0f766e}
   .resume{padding:0;max-width:none}
   .resume h1{font-size:22pt;margin:0}
   .resume h2{margin:9pt 0 4pt;font-size:9.5pt;padding-bottom:2pt}
@@ -217,7 +217,7 @@ h1{letter-spacing:-.03em}
 .hero-panel .actions{margin-top:26px}
 .hero-id{text-align:center;display:flex;flex-direction:column;align-items:center}
 .portrait{width:190px;height:190px;border-radius:50%;display:grid;place-items:center;container-type:size;
-  background:radial-gradient(circle at 30% 25%,var(--accent) 0%,#7c2d12 55%,#1e3a5f 100%);
+  background:radial-gradient(circle at 30% 25%,var(--accent) 0%,#134e4a 55%,#1e3a5f 100%);
   box-shadow:0 0 0 6px var(--surface),0 0 0 7px var(--panel-line),0 18px 40px -18px rgba(20,30,40,.45)}
 .portrait span{font:700 24cqi/1 var(--display);color:#fff;letter-spacing:.02em}
 .portrait img{width:100%;height:100%;object-fit:cover;border-radius:50%}
