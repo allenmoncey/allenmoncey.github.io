@@ -49,6 +49,24 @@
 <dl class="tldr"><div><dt>Problem</dt><dd>Virtual factories and VR training show machines but rarely sound like them, and there is little machine audio to train AI on.</dd></div><div><dt>What I built</dt><dd>A neural network that learns to compress and rebuild machining sound, keeping both its loudness and phase.</dd></div><div><dt>Result</dt><dd>Rebuilt recorded machining sound almost exactly after 6 hours of training on 4 hours of audio.</dd></div><div><dt>Why it matters</dt><dd>A first step toward generating realistic machine sound for operator training and sound-based fault spotting. Peer-reviewed in <em>Manufacturing Letters</em> (2025).</dd></div></dl>
 <dl class="case-meta"><div><dt>Role</dt><dd>First author; model design, training, evaluation</dd></div><div><dt>When</dt><dd>2023 – 2025, ASU</dd></div><div><dt>Published</dt><dd>Manufacturing Letters 44 (2025), NAMRC 53</dd></div></dl>
 </header>
+<section class="listen" aria-labelledby="listen-h">
+<div class="listen-text">
+<p class="eyebrow">Try it</p>
+<h2 id="listen-h">Hear what a cheap sensor misses</h2>
+<p>This is a real CNC mill from the dataset behind this project. Play it, then switch sensors and watch most of the sound disappear. My next model, from 2026, is trained to rebuild it.</p>
+<fieldset class="ears"><legend>Listen with</legend>
+<label><input type="radio" name="ear" value="full" checked><span>22 kHz microphone</span></label>
+<label><input type="radio" name="ear" value="low"><span>1 kHz sensor</span></label>
+</fieldset>
+<div class="actions"><button class="btn primary listen-play" type="button" aria-pressed="false"><span>Play the machine</span></button><a class="btn" href="sensor-codec.html">See the 2026 model</a></div>
+<p class="listen-msg" role="status"></p>
+</div>
+<div class="listen-view">
+<canvas role="img" aria-label="Bar chart of loudness by pitch. The microphone captures sound up to 11 kHz; the 1 kHz sensor captures only sound below 500 Hz."></canvas>
+<div class="listen-axis" aria-hidden="true"><span style="left:0">0</span><span style="left:21.3%">500 Hz</span><span style="left:42.6%">2 kHz</span><span style="left:67.3%">5 kHz</span><span style="left:100%">11 kHz</span></div>
+<p class="listen-out" aria-live="polite" data-full="Hears up to 11,000 Hz. Sends 353 kbps." data-low="Hears up to 500 Hz. Sends 16 kbps, 22 times less.">Hears up to 11,000 Hz. Sends 353 kbps.</p>
+</div>
+</section>
 <div class="case-body">
 <article>
 <h2>The problem</h2>
@@ -86,5 +104,6 @@
 </footer>
 <script src="links.js"></script>
 <script src="main.js"></script>
+<script src="home.js"></script>
 </body>
 </html>

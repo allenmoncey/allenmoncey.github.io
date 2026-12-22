@@ -1,4 +1,4 @@
-// Home page: machine-sound panel and the machine/twin wave in the hero.
+// Machine-sound panel (audio page) and the machine/twin wave (home page).
 (function () {
   var still = matchMedia('(prefers-reduced-motion: reduce)');
 
