@@ -45,6 +45,7 @@
 <p class="eyebrow">Metal additive manufacturing · Robotics</p>
 <h1>Robotic wire-laser metal DED cell</h1>
 <p class="lead">Metal 3D printing research on an industrial robot cell: a Meltio wire-laser head on a FANUC R-1000iA/80F robot with a 2-axis positioner.</p>
+<figure class="fig fig-top" id="fig-1"><a href="images/meltio-fanuc-cell.jpg"><img src="images/meltio-fanuc-cell.jpg" width="723" height="639" alt="Yellow FANUC R-1000iA/80F robot carrying a Meltio wire-laser deposition head over a yellow two-axis positioner in the lab." decoding="async"></a><figcaption><span class="fig-n">Fig. 1</span> The cell: Meltio wire-laser head on the FANUC R-1000iA/80F, with the 2-axis positioner. Photo from Varghese, Starly &amp; Iquebal, NAMRC 54 presentation (2026).</figcaption></figure>
 <dl class="tldr"><div><dt>Problem</dt><dd>Robotic metal 3D printing joins a deposition head, an industrial robot and a positioner from different vendors, and faults between them stop builds.</dd></div><div><dt>What I built</dt><dd>I run builds on a Meltio wire-laser head mounted on a FANUC R-1000iA/80F robot with a 2-axis positioner, and traced and fixed faults between the printing software and the robot.</dd></div><div><dt>Result</dt><dd>The cell came back into service for experimental builds.</dd></div><div><dt>Why it matters</dt><dd>I run and repair the hardware of metal additive manufacturing, alongside my modeling work.</dd></div></dl>
 <dl class="case-meta"><div><dt>Role</dt><dd>Researcher and cell operator</dd></div><div><dt>Where</dt><dd>ASU manufacturing lab</dd></div><div><dt>Process</dt><dd>Wire-laser directed energy deposition</dd></div></dl>
 </header>
@@ -52,7 +53,6 @@
 <article>
 <h2>The problem</h2>
 <p><strong>Directed energy deposition (DED)</strong> is a form of metal 3D printing: a laser melts metal wire as a robot moves the print head, building a part layer by layer. Robotic DED can print and repair large metal parts, but only if the head, the robot and the positioner behave as one machine. In a research cell built from different vendors&rsquo; equipment, faults between them stop builds and take the cell out of service.</p>
-<figure class="fig" id="fig-1"><a href="images/meltio-fanuc-cell.jpg"><img src="images/meltio-fanuc-cell.jpg" width="723" height="639" alt="Yellow FANUC R-1000iA/80F robot carrying a Meltio wire-laser deposition head over a yellow two-axis positioner in the lab." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 1</span> The cell: Meltio wire-laser head on the FANUC R-1000iA/80F, with the 2-axis positioner. Photo from Varghese, Starly &amp; Iquebal, NAMRC 54 presentation (2026).</figcaption></figure>
 <h2>Approach</h2>
 <p>I run metal additive manufacturing research on a wire-laser DED cell:</p>
 <ul>
@@ -63,8 +63,9 @@
 <p>When builds failed, I traced the faults to the integration between the Meltio software and the robot controller, isolated the cause and fixed it, so the cell could keep running experiments.</p>
 
 <h2>Results</h2>
-<div class="results"><div><strong>6 + 2 axes</strong><span>robot plus positioner</span></div><div><strong>Back in service</strong><span>integration faults diagnosed and fixed</span></div></div>
-<p>With the faults fixed, the cell is available again for experimental builds.</p>
+<p>With the faults fixed, the cell is available again for experimental builds. These are test parts printed on it in March 2026.</p>
+<figure class="fig" id="fig-2"><a href="images/ded-parts-plate.jpg"><img src="images/ded-parts-plate.jpg" width="1200" height="951" alt="Three printed metal test parts on a steel plate: a tall thin bar, a hollow cylinder and a small block." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 2</span> Three test parts on one steel build plate, on the positioner.</figcaption></figure>
+<div class="fig-pair"><figure class="fig" id="fig-3"><a href="images/ded-cylinder.jpg"><img src="images/ded-cylinder.jpg" width="900" height="634" alt="Close-up of a hollow printed metal cylinder on a crosshatched base layer." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 3</span> Hollow cylinder.</figcaption></figure><figure class="fig" id="fig-4"><a href="images/ded-block.jpg"><img src="images/ded-block.jpg" width="900" height="634" alt="Close-up of a small printed metal block on a crosshatched base layer." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 4</span> Solid block. The layers and the crosshatched base are visible.</figcaption></figure></div>
 
 <h2>My role</h2>
 <p>Hands-on operator and troubleshooter: preparing and running builds, diagnosing software and robot faults, and fixing them.</p>

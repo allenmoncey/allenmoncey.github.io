@@ -242,7 +242,7 @@ h1{letter-spacing:-.03em}
 /* ---- gallery ---- */
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:22px}
 .g-item{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.g-media{position:relative;aspect-ratio:16/10;background:#fff;border-bottom:1px solid var(--line)}
+.g-media{position:relative;aspect-ratio:16/10;background:var(--chip);border-bottom:1px solid var(--line)}
 .g-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .g-ph{aspect-ratio:16/10;display:grid;place-items:center;text-align:center;padding:20px;border-bottom:1px solid var(--line);
   background:repeating-linear-gradient(45deg,var(--chip) 0 12px,transparent 12px 24px);color:var(--accent-ink);font:600 0.8125rem/1.5 var(--mono);letter-spacing:.04em}
@@ -307,3 +307,21 @@ h1,h2,h3,.tagline,.eyebrow,.stat,.news p,.g-item figcaption{overflow-wrap:break-
 @media (max-width:22em){.explore{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){.ex{transition:none}}
 @media print{.explore{display:none}}
+
+/* pictures on project cards, first figure under the title */
+.card-pic{height:200px;margin:-24px -24px 18px;border-bottom:1px solid var(--line);border-radius:var(--radius) var(--radius) 0 0;overflow:hidden;background:#fff;display:grid;place-items:center}
+.card-pic:has(.dia){background:var(--panel-a)}
+.card-pic img{width:100%;height:100%;object-fit:contain}
+.card-pic img[src$=".jpg"]{object-fit:cover}
+.dia{width:100%;max-width:560px;height:auto;max-height:100%;display:block;margin:0 auto}
+.dia rect{fill:var(--surface);stroke:var(--accent);stroke-width:1.5}
+.dia path{fill:none;stroke:var(--muted);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.dia text{fill:var(--ink);font:600 14px var(--display);text-anchor:middle}
+.dia .s{fill:var(--muted);font-weight:400;font-size:13px}
+.fig-top{margin:20px 0 24px}
+.fig-top img{max-height:380px}
+.fig-top .dia{background:var(--panel-a);border:1px solid var(--line);border-radius:8px;max-width:none;max-height:300px}
+.fig-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media (max-width:40em){.card-pic{height:auto;min-height:120px;max-height:220px}.fig-pair{gap:12px}}
+@media print{.card-pic{display:none}}
+@media print{.resume h2,.resume h3,.resume .row,.resume .sub{break-after:avoid}.resume li{break-inside:avoid}.resume>p{font-size:9.6pt!important}}

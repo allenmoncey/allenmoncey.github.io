@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://allenmoncey.github.io/sitemap.xml
