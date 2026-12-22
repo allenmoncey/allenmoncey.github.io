@@ -58,6 +58,11 @@
 <li><strong>Edge hardware.</strong> Industrial data-acquisition channels that sample at 50–100 kHz cost $1,000–5,000 each. The $50–200 microcontroller devices a plant can afford at scale capture much lower rates and miss the high-frequency signatures of tool wear and bearing faults.</li>
 </ul>
 
+<h3>Hear what a low-cost sensor misses</h3>
+<p>The same 10 seconds of CNC milling, as a 22 kHz microphone records it and as a 1 kHz sensor would. Headphones help. The pictures show pitch from 0 to 11 kHz, bottom to top: at 1 kHz, everything above 500 Hz is gone.</p>
+<div class="fig-pair"><figure class="clip"><img src="images/spectrum-cnc-sample-1.jpg" width="800" height="360" alt="Spectrogram of the original clip, with sound at every pitch up to 11 kHz." loading="lazy" decoding="async"><figcaption><strong>22 kHz recording.</strong> The original sound.</figcaption><audio controls preload="none" src="audio/cnc-sample-1.wav" aria-label="22 kHz recording."></audio></figure><figure class="clip"><img src="images/spectrum-cnc-sample-1-as-1khz.jpg" width="800" height="360" alt="Spectrogram of the 1 kHz version, empty except for a thin band at the bottom." loading="lazy" decoding="async"><figcaption><strong>1 kHz version.</strong> The same clip reduced to 1,000 samples a second.</figcaption><audio controls preload="none" src="audio/cnc-sample-1-as-1khz.wav" aria-label="1 kHz version."></audio></figure></div>
+<p class="muted">Clip from my <a href="https://github.com/allenmoncey1/Machining-Data">machining audio samples on GitHub</a>.</p>
+
 <h2>Approach</h2>
 <p>I built a <strong>VQ-VAE</strong> (vector-quantized variational autoencoder): a neural network that compresses each second of signal into a short list of entries from a learned dictionary, called the <em>codebook</em>, and rebuilds the signal from that list. The entries, or tokens, are small enough to send over a busy network. The model has two modes:</p>
 <ul>

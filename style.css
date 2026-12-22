@@ -325,3 +325,9 @@ h1,h2,h3,.tagline,.eyebrow,.stat,.news p,.g-item figcaption{overflow-wrap:break-
 @media (max-width:40em){.card-pic{height:auto;min-height:120px;max-height:220px}.fig-pair{gap:12px}}
 @media print{.card-pic{display:none}}
 @media print{.resume h2,.resume h3,.resume .row,.resume .sub{break-after:avoid}.resume li{break-inside:avoid}.resume>p{font-size:9.6pt!important}}
+.clip{margin:0 0 16px}
+.clip img{display:block;width:100%;height:auto;border-radius:8px}
+.clip figcaption{font-size:0.875rem;color:var(--muted);margin:8px 0;line-height:1.5}
+.clip strong{color:var(--ink)}
+.clip audio{display:block;width:100%;height:40px}
+@media (max-width:40em){.fig-pair:has(.clip){grid-template-columns:minmax(0,1fr)}}
