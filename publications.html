@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=3d44c376">
+<link rel="stylesheet" href="style.css?v=468244dd">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
@@ -43,15 +43,34 @@
 <div class="wrap">
 <header class="case-head page-head">
 <p class="eyebrow">Publications</p>
-<h1>Peer-reviewed work</h1>
-<p class="lead">Two first-author papers in <em>Manufacturing Letters</em>, a conference talk with an industry partner, and my M.S. work on epidemic simulation. <a href="https://scholar.google.com/citations?user=68sjyZgAAAAJ&amp;hl=en" rel="me">All publications and citations on Google Scholar ↗</a></p>
+<h1>Papers and talks</h1>
+<p class="lead">Two first-author papers in <em>Manufacturing Letters</em>, a conference talk with an industry partner, and my earlier work on epidemic simulation. <a href="https://scholar.google.com/citations?user=68sjyZgAAAAJ&amp;hl=en" rel="me">All publications and citations on Google Scholar ↗</a></p>
 </header>
 </div>
 
-<section class="section wrap first" id="publications">
-<article class="pub"><span class="year">2026</span><div><strong><a href="https://doi.org/10.1016/j.mfglet.2026.08.060">Vector quantization of complex sensor data in limited network bandwidth and edge hardware constrained digital twins</a></strong><p><b>Varghese, A.</b>, Starly, B., &amp; Iquebal, A. · <em>Manufacturing Letters</em> 49, 1550–1561 · NAMRC 54</p></div></article>
-<article class="pub"><span class="year">2025</span><div><strong><a href="https://doi.org/10.1016/j.mfglet.2025.06.166">Complex value autoencoder for machinery audio generation</a></strong><p><b>Varghese, A.</b>, Starly, B., &amp; Iquebal, A. · <em>Manufacturing Letters</em> 44, 1468–1478 · NAMRC 53 · <a href="msec-2025-audio-autoencoder-poster.pdf">Poster (PDF)</a></p></div></article>
-<article class="pub"><span class="year">2025</span><div><strong><a href="tooth-inspection.html">AI-driven vision-based monitoring system for quality inspection of cutting tools</a></strong><p><b>Varghese, A.</b>, Iquebal, A., Tarr, J., &amp; Rakurty, C. S. · Presentation, NAMRC 53, with The M.K. Morse Company</p></div></article>
+<section class="section wrap first" id="publications" aria-label="Papers and talks">
+<article class="pp"><div class="pp-pic"><img src="images/spectrum-cnc-sample-1.jpg" width="800" height="360" alt="Spectrogram of CNC milling sound." loading="lazy" decoding="async"></div><div><p class="pp-year">2026 · Journal paper</p><h2><a href="https://doi.org/10.1016/j.mfglet.2026.08.060">Vector quantization of complex sensor data in limited network bandwidth and edge hardware constrained digital twins</a></h2><p class="pp-by"><b>Varghese, A.</b>, Starly, B., &amp; Iquebal, A. · <em>Manufacturing Letters</em> 49, 1550–1561 · Presented at NAMRC 54</p><p>A model that rebuilds 22 kHz machine sound from a 1 kHz sensor, so a digital twin needs 22 times less data. It beat the best standard interpolation method, 35.2 dB to 34.4 dB.</p><ul class="pp-links"><li><a href="https://doi.org/10.1016/j.mfglet.2026.08.060">Paper (open access)</a></li><li><a href="sensor-codec.html">Project page</a></li><li><a href="https://github.com/allenmoncey/sensor-token-codec">Code (re-implementation)</a></li></ul><details class="bib"><summary>BibTeX</summary><pre>@article{varghese2026vector,
+  title = {Vector quantization of complex sensor data in limited network bandwidth and edge hardware constrained digital twins},
+  author = {Varghese, A. and Starly, B. and Iquebal, A.},
+  journal = {Manufacturing Letters},
+  volume = {49},
+  pages = {1550--1561},
+  year = {2026},
+  doi = {10.1016/j.mfglet.2026.08.060}
+}</pre></details></div></article>
+<article class="pp"><div class="pp-pic"><img src="images/cards/audio-autoencoder.png" width="760" height="428" alt="Plot of real and rebuilt machine audio, closely overlapping." loading="lazy" decoding="async"></div><div><p class="pp-year">2025 · Journal paper</p><h2><a href="https://doi.org/10.1016/j.mfglet.2025.06.166">Complex value autoencoder for machinery audio generation</a></h2><p class="pp-by"><b>Varghese, A.</b>, Starly, B., &amp; Iquebal, A. · <em>Manufacturing Letters</em> 44, 1468–1478 · Presented at NAMRC 53</p><p>A neural network that learns the loudness and phase of machine sound together, so virtual factories and VR training can sound like the real machine.</p><ul class="pp-links"><li><a href="https://doi.org/10.1016/j.mfglet.2025.06.166">Paper (open access)</a></li><li><a href="audio-autoencoder.html">Project page</a></li><li><a href="msec-2025-audio-autoencoder-poster.pdf">Poster (PDF)</a></li></ul><details class="bib"><summary>BibTeX</summary><pre>@article{varghese2025complex,
+  title = {Complex value autoencoder for machinery audio generation},
+  author = {Varghese, A. and Starly, B. and Iquebal, A.},
+  journal = {Manufacturing Letters},
+  volume = {44},
+  pages = {1468--1478},
+  year = {2025},
+  doi = {10.1016/j.mfglet.2025.06.166}
+}</pre></details></div></article>
+<article class="pp"><div class="pp-pic"><img src="images/cards/tooth-inspection.jpg?v=2" width="760" height="428" alt="Camera and lights around a bandsaw blade." loading="lazy" decoding="async"></div><div><p class="pp-year">2025 · Conference talk</p><h2><a href="tooth-inspection.html">AI-driven vision-based monitoring system for quality inspection of cutting tools</a></h2><p class="pp-by"><b>Varghese, A.</b>, Iquebal, A., Tarr, J., &amp; Rakurty, C. S. · Presentation, NAMRC 53, with The M.K. Morse Company</p><p>Turns a judgment made by eye into one score per saw tooth, with a control limit that flags burrs and bulges.</p><ul class="pp-links"><li><a href="tooth-inspection.html">Project page</a></li></ul></div></article>
+</section>
+<section class="section wrap" aria-labelledby="ms-h">
+<div class="section-head"><h2 id="ms-h">Epidemic modeling</h2><p>Work from my master&rsquo;s degree at Arizona State University.</p></div>
 <article class="pub"><span class="year">2022</span><div><strong><a href="https://doi.org/10.1145/3555310">SIRTEM: Spatially informed rapid testing for epidemic modeling and response to COVID-19</a></strong><p>Azad, F. T., Dodge, R. W., <b>Varghese, A. M.</b>, Lee, J., Pedrielli, G., Candan, K. S., &amp; Chowell-Puente, G. · <em>ACM Transactions on Spatial Algorithms and Systems</em> 8(4), 1–43</p></div></article>
 <article class="pub"><span class="year">2022</span><div><strong><a href="seir-simulator.html">Multi-variant spatially informed rapid testing for epidemic model</a></strong><p><b>Varghese, A. M.</b> · M.S. thesis, Arizona State University · Extends SIRTEM from one COVID-19 variant to two (Delta and Omicron)</p></div></article>
 </section>
