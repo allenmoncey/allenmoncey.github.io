@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=468244dd">
+<link rel="stylesheet" href="style.css?v=875a124a">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
@@ -49,6 +49,21 @@
 <dl class="tldr"><div><dt>Problem</dt><dd>Digital twins need live, detailed machine data, but factory networks can&rsquo;t carry it from hundreds of sensors, and sensors that capture it cost $1,000–5,000 per channel.</dd></div><div><dt>What I built</dt><dd>An AI model with two modes: one shrinks high-quality sensor data before it is sent; the other rebuilds full-quality 22 kHz audio from a low-cost sensor&rsquo;s 1 kHz signal.</dd></div><div><dt>Result</dt><dd>Rebuilt audio meets the high-fidelity bar, beats standard interpolation and takes about 36 ms per second of sound.</dd></div><div><dt>Why it matters</dt><dd>Plants could feed digital twins detailed data over existing networks with cheaper sensors. Peer-reviewed in <em>Manufacturing Letters</em> (2026).</dd></div></dl>
 <dl class="case-meta"><div><dt>Role</dt><dd>First author; framework design, training, evaluation</dd></div><div><dt>When</dt><dd>2023 – 2026, ASU</dd></div><div><dt>Published</dt><dd>Manufacturing Letters 49 (2026), NAMRC 54</dd></div></dl>
 </header>
+<section class="codec" aria-labelledby="codec-h">
+<h2 id="codec-h">Watch sound become numbers</h2>
+<p>Ten seconds of a real CNC mill. The sensor side turns the sound into a short list of numbers, sends only those, and the digital twin rebuilds the sound from them.</p>
+<div class="codec-controls">
+<fieldset class="ears"><legend>Listen to</legend><label><input type="radio" name="codec-ear" value="machine" checked><span>The machine</span></label><label><input type="radio" name="codec-ear" value="twin"><span>The twin&rsquo;s rebuilt sound</span></label></fieldset>
+<button class="btn primary listen-play" type="button" aria-pressed="false"><span>Play</span></button>
+</div>
+<p class="listen-msg" role="status"></p>
+<div class="codec-strips">
+<div class="strip s-machine"><p><strong>The machine</strong> <span>what the microphone records</span> <b>353 kbps</b></p><div class="strip-pic"><img src="images/token-demo-machine.jpg" width="864" height="256" alt="Sound picture of the recording: bright horizontal lines at the machine&rsquo;s steady tones, with a short change about eight seconds in." decoding="async"></div></div>
+<div class="strip s-net"><p><strong>On the network</strong> <span>1,382 numbers a second</span> <b>12 kbps</b></p><div class="strip-pic"><img src="images/token-demo-tokens.png" width="864" height="256" alt="The same ten seconds as a coarse grid of 64 by 216 colored cells, one per number sent." decoding="async"></div><p class="codec-live" aria-hidden="true"><span>Sending</span> <code class="codec-ids"></code> &hellip;</p></div>
+<div class="strip s-twin"><p><strong>The digital twin</strong> <span>rebuilt from the numbers alone</span> <b>28&times; less data</b></p><div class="strip-pic"><img src="images/token-demo-twin.jpg" width="864" height="256" alt="Sound picture rebuilt from the numbers: the same lines and the same change, slightly smoother in the faint areas." decoding="async"></div></div>
+</div>
+<p class="tip">Left to right is time (10 s); bottom to top is pitch (0 to 11 kHz). Each color in the middle strip is one of 512 patterns the model has learned. This is real output from the <a href="https://github.com/allenmoncey/sensor-token-codec">open-source version of my model</a>, which was trained only on synthetic machine sound and had never heard this recording. It is a simpler model than the ones in the paper, so its numbers differ from the results below. Fine noise is smoothed out, and sound phase is estimated.</p>
+</section>
 <div class="case-body">
 <article>
 <h2>The problem</h2>
@@ -107,5 +122,6 @@
 <script src="links.js?v=282bf112"></script>
 <script src="main.js?v=5cdb42cd"></script>
 <script src="demos.js?v=6fc4d418"></script>
+<script src="codec-demo.js?v=7e84826f"></script>
 </body>
 </html>
