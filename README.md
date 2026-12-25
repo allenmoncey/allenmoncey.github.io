@@ -10,6 +10,7 @@ Static site (plain HTML, CSS and JavaScript, no build step) served by GitHub Pag
 - `links.js` — code repository URL for each project page; a "Code on GitHub" link appears on a page once its URL is set
 - `demos.js` — the "Would you reject this tooth?" and network demos; `home.js` — sound player and home page wave
 - `codec-demo.js` — the "Watch sound become numbers" demo; its pictures and rebuilt audio come from the public sensor-token-codec model run on `audio/cnc-sample-1.wav`
+- `video/` — silent clips of the Meltio cell printing (robot page and home page card); `main.js` starts them when they scroll into view
 - `style.css`, `main.js`, `favicon.svg`, `og-image.png`, `404.html`
 
 Preview locally with `python -m http.server` and open http://localhost:8000.

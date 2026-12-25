@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=875a124a">
+<link rel="stylesheet" href="style.css?v=a8c5c99b">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
@@ -45,7 +45,7 @@
 <p class="eyebrow">Metal additive manufacturing · Robotics</p>
 <h1>Robotic wire-laser metal DED cell</h1>
 <p class="lead">Metal 3D printing research on an industrial robot cell: a Meltio wire-laser head on a FANUC R-1000iA/80F robot with a 2-axis positioner.</p>
-<figure class="fig fig-top" id="fig-1"><a href="images/meltio-fanuc-cell.jpg"><img src="images/meltio-fanuc-cell.jpg" width="723" height="639" alt="Yellow FANUC R-1000iA/80F robot carrying a Meltio wire-laser deposition head over a yellow two-axis positioner in the lab." decoding="async"></a><figcaption><span class="fig-n">Fig. 1</span> The cell: Meltio wire-laser head on the FANUC R-1000iA/80F, with the 2-axis positioner. Photo from Varghese, Starly &amp; Iquebal, NAMRC 54 presentation (2026).</figcaption></figure>
+<div class="fig-pair fig-tall"><figure class="fig" id="fig-1"><video src="video/meltio-printing.mp4" poster="images/meltio-printing.jpg" width="720" height="1280" muted loop playsinline controls preload="none" data-play aria-label="The robot printing metal: a small orange glow under the head as it moves over a steel plate."></video><figcaption><span class="fig-n">Fig. 1</span> The cell printing, filmed through its window. The orange glow is metal being melted onto the plate. No sound.</figcaption></figure><figure class="fig" id="fig-2"><a href="images/meltio-cell-front.jpg"><img src="images/meltio-cell-front.jpg" width="720" height="1280" alt="Yellow FANUC robot holding the black deposition head above a steel plate with three small printed blocks, on a yellow two-axis positioner." decoding="async"></a><figcaption><span class="fig-n">Fig. 2</span> The whole cell: the robot and deposition head, with the 2-axis positioner in front holding the build plate.</figcaption></figure></div>
 <dl class="tldr"><div><dt>Problem</dt><dd>Robotic metal 3D printing joins a deposition head, an industrial robot and a positioner from different vendors, and faults between them stop builds.</dd></div><div><dt>What I built</dt><dd>I run builds on a Meltio wire-laser head mounted on a FANUC R-1000iA/80F robot with a 2-axis positioner, and traced and fixed faults between the printing software and the robot.</dd></div><div><dt>Result</dt><dd>The cell came back into service for experimental builds.</dd></div><div><dt>Why it matters</dt><dd>I run and repair the hardware of metal additive manufacturing, alongside my modeling work.</dd></div></dl>
 <dl class="case-meta"><div><dt>Role</dt><dd>Researcher and cell operator</dd></div><div><dt>Where</dt><dd>ASU manufacturing lab</dd></div><div><dt>Process</dt><dd>Wire-laser directed energy deposition</dd></div></dl>
 </header>
@@ -62,10 +62,13 @@
 </ul>
 <p>When builds failed, I traced the faults to the integration between the Meltio software and the robot controller, isolated the cause and fixed it, so the cell could keep running experiments.</p>
 
+<figure class="fig" id="fig-3"><a href="images/meltio-fanuc-cell.jpg"><img src="images/meltio-fanuc-cell.jpg" width="723" height="639" alt="Yellow FANUC R-1000iA/80F robot carrying a Meltio wire-laser deposition head over a yellow two-axis positioner in the lab." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 3</span> The cell: Meltio wire-laser head on the FANUC R-1000iA/80F, with the 2-axis positioner. Photo from Varghese, Starly &amp; Iquebal, NAMRC 54 presentation (2026).</figcaption></figure>
 <h2>Results</h2>
 <p>With the faults fixed, the cell is available again for experimental builds. These are test parts printed on it in March 2026.</p>
-<figure class="fig" id="fig-2"><a href="images/ded-parts-plate.jpg"><img src="images/ded-parts-plate.jpg" width="1200" height="951" alt="Three printed metal test parts on a steel plate: a tall thin bar, a hollow cylinder and a small block." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 2</span> Three test parts on one steel build plate, on the positioner.</figcaption></figure>
-<div class="fig-pair"><figure class="fig" id="fig-3"><a href="images/ded-cylinder.jpg"><img src="images/ded-cylinder.jpg" width="900" height="634" alt="Close-up of a hollow printed metal cylinder on a crosshatched base layer." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 3</span> Hollow cylinder.</figcaption></figure><figure class="fig" id="fig-4"><a href="images/ded-block.jpg"><img src="images/ded-block.jpg" width="900" height="634" alt="Close-up of a small printed metal block on a crosshatched base layer." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 4</span> Solid block. The layers and the crosshatched base are visible.</figcaption></figure></div>
+<figure class="fig" id="fig-4"><a href="images/ded-parts-plate.jpg"><img src="images/ded-parts-plate.jpg" width="1200" height="951" alt="Three printed metal test parts on a steel plate: a tall thin bar, a hollow cylinder and a small block." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 4</span> Three test parts on one steel build plate, on the positioner.</figcaption></figure>
+<div class="fig-pair"><figure class="fig" id="fig-5"><a href="images/ded-cylinder.jpg"><img src="images/ded-cylinder.jpg" width="900" height="634" alt="Close-up of a hollow printed metal cylinder on a crosshatched base layer." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 5</span> Hollow cylinder.</figcaption></figure><figure class="fig" id="fig-6"><a href="images/ded-block.jpg"><img src="images/ded-block.jpg" width="900" height="634" alt="Close-up of a small printed metal block on a crosshatched base layer." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 6</span> Solid block. The layers and the crosshatched base are visible.</figcaption></figure></div>
+<p>More test parts from the cell:</p>
+<div class="fig-pair"><figure class="fig" id="fig-7"><a href="images/ded-plate-walls-blocks.jpg"><img src="images/ded-plate-walls-blocks.jpg" width="1210" height="800" alt="Steel plate with three printed blocks, six thin walls and two zigzag strips." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 7</span> Blocks, thin walls and zigzag strips printed on one plate.</figcaption></figure><figure class="fig" id="fig-8"><a href="images/ded-blocks-close.jpg"><img src="images/ded-blocks-close.jpg" width="1210" height="800" alt="Close-up of two printed metal blocks with clearly visible layers and a bronze-colored base." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 8</span> Two of the blocks up close, with the layers visible.</figcaption></figure></div>
 
 <h2>My role</h2>
 <p>Hands-on operator and troubleshooter: preparing and running builds, diagnosing software and robot faults, and fixing them.</p>
@@ -85,6 +88,6 @@
 <div class="wrap"><span>&copy; <span id="year">2026</span> Allen Moncey Varghese</span><span><a href="mailto:allen.moncey@gmail.com">allen.moncey@gmail.com</a> · <a href="https://www.linkedin.com/in/allen-moncey-varghese-35aa01119" rel="me">LinkedIn</a> · <a href="https://scholar.google.com/citations?user=68sjyZgAAAAJ&amp;hl=en" rel="me">Google Scholar</a> · <a href="https://github.com/allenmoncey" rel="me">GitHub</a></span></div>
 </footer>
 <script src="links.js?v=282bf112"></script>
-<script src="main.js?v=5cdb42cd"></script>
+<script src="main.js?v=439633a7"></script>
 </body>
 </html>

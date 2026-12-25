@@ -45,6 +45,19 @@
       label();
     });
   }
+  // Silent clips start when they come into view, unless the visitor prefers less motion.
+  var clips = document.querySelectorAll('video[data-play]');
+  if (clips.length && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var seen = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        seen.unobserve(e.target);
+        var p = e.target.play();
+        if (p) p.catch(function () {});
+      });
+    }, { threshold: .5 });
+    clips.forEach(function (v) { seen.observe(v); });
+  }
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 })();

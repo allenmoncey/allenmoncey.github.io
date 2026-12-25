@@ -477,3 +477,11 @@ h1,h2,h3,.tagline,.eyebrow,.stat,.news p,.g-item figcaption{overflow-wrap:break-
 @media (max-width:40em){.codec{padding:22px 14px;border-radius:16px}.strip{padding:10px 10px 12px}.strip-pic img{height:92px}}
 @media print{.codec{display:none}}
 .resume{overflow-wrap:anywhere}
+
+/* clips */
+.card-pic video{display:block;width:100%;height:100%;object-fit:cover}
+.fig video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#000}
+.fig-tall{margin:20px 0 24px;max-width:760px}
+.fig-tall .fig{margin:0}
+.fig-tall .fig img{width:100%;max-height:none}
+@media print{.fig-tall video{display:none}}
