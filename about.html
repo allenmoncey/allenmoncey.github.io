@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=112c47b6">
+<link rel="stylesheet" href="style.css?v=c4c9f5bb">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
@@ -39,19 +39,22 @@
 </div>
 </nav>
 </header>
-<main id="main">
+<main id="main" class="about">
 <div class="wrap">
-<header class="case-head page-head">
+<header class="case-head page-head about-head">
+<div>
 <h1>About</h1>
 <p class="lead">I started as a mechanical engineer running production schedules and purchase orders. That job showed me what a factory needs from data: shorter cycles and on-time delivery. My industrial engineering degree added statistics and experiment design, and my PhD at Arizona State University is about making AI work under real shop-floor limits: bandwidth, edge hardware and noisy sensors.</p>
+</div>
+<img src="images/allen-headshot.jpg" width="480" height="480" alt="Allen Moncey Varghese" decoding="async">
 </header>
 </div>
 
 <section class="section wrap first" aria-labelledby="exp-h">
-<div class="two">
-<div><h2 id="exp-h">Experience</h2></div>
+<div class="wide">
+<h2 id="exp-h">Experience</h2>
 <ol class="timeline">
-<li><span class="when">Aug 2023 – present</span><h3>Graduate Research Associate, AI &amp; Digital Twin Manufacturing</h3><p class="org">Arizona State University · Advisors: Dr. Binil Starly &amp; Dr. Ashif Iquebal</p>
+<li><span class="when">Aug 2023 – present</span><h3>Graduate Research Associate, AI &amp; Digital Twin Manufacturing</h3><p class="org">Arizona State University<span class="sep"> · </span><span class="org2">Advisors: Dr.&nbsp;Binil Starly &amp; Dr.&nbsp;Ashif Iquebal</span></p>
 <ul>
 <li>Developed an AI model (VQ-VAE) that shrinks CNC machine audio for real-time digital twins and rebuilds full-quality 22 kHz audio from low-cost 1 kHz sensors, beating standard interpolation (<a href="sensor-codec.html">project</a>).</li>
 <li>Built a complex-valued autoencoder that reconstructs CNC audio (MSE 8 × 10⁻⁴) and generates new audio (MSE ≈ 0.20) (<a href="audio-autoencoder.html">project</a>).</li>
@@ -59,24 +62,24 @@
 <li>Run metal 3D printing (wire-laser DED) research on a Meltio head mounted on a FANUC R-1000iA/80F robot with a 2-axis positioner; fixed faults between the printing software and the robot (<a href="meltio-robotics.html">project</a>).</li>
 <li>Recorded a 4-hour CNC audio dataset from a designed experiment (3 spindle speeds × 3 feeds per tooth) (<a href="machining-doe.html">project</a>).</li>
 </ul></li>
-<li><span class="when">Nov 2022 – Aug 2023</span><h3>Graduate Research Volunteer, Digital Twin Simulation</h3><p class="org">Arizona State University · Advisor: Dr. Ashif Iquebal</p>
+<li><span class="when">Nov 2022 – Aug 2023</span><h3>Graduate Research Volunteer, Digital Twin Simulation</h3><p class="org">Arizona State University<span class="sep"> · </span><span class="org2">Advisor: Dr.&nbsp;Ashif Iquebal</span></p>
 <ul><li>Built machining-center CAD in Fusion 360 and integrated it into Unreal Engine 5.1 for real-time digital-twin and VR tool-failure simulation.</li></ul></li>
-<li><span class="when">Dec 2020 – Jul 2022</span><h3>Graduate Research Assistant, Epidemic Modeling &amp; Data Analytics</h3><p class="org">Arizona State University · Advisor: Dr. Giulia Pedrielli</p>
+<li><span class="when">Dec 2020 – Jul 2022</span><h3>Graduate Research Assistant, Epidemic Modeling &amp; Data Analytics</h3><p class="org">Arizona State University<span class="sep"> · </span><span class="org2">Advisor: Dr.&nbsp;Giulia Pedrielli</span></p>
 <ul><li>Co-authored SIRTEM, a single-variant COVID-19 testing model (ACM TSAS, 2022), and extended it to two variants, Delta and Omicron, for my M.S. thesis: MATLAB simulation calibrated to reported data with a normalized error of about 0.28, plus Tableau data pipelines (<a href="seir-simulator.html">project</a>).</li></ul></li>
-<li><span class="when">May 2019 – Jul 2020</span><h3>Production and Operations Engineer</h3><p class="org">Hebron Greenfield · Kochi, India</p>
+<li><span class="when">May 2019 – Jul 2020</span><h3>Production and Operations Engineer</h3><p class="org">Hebron Greenfield<span class="sep"> · </span><span class="org2">Kochi, India</span></p>
 <ul><li>Cut production cycle time 25% and raised profit margins 20% across 15 projects through data-driven scheduling and process improvement.</li>
 <li>Reached 95% on-time delivery through purchase-order planning and expediting.</li>
 <li>Introduced a raw-material reuse policy that reduced waste 10%.</li></ul></li>
-<li><span class="when">May 2017 – Jul 2017</span><h3>Manufacturing Intern</h3><p class="org">Kerala Agro Machinery Corporation Ltd · Kochi, India</p>
+<li><span class="when">May 2017 – Jul 2017</span><h3>Manufacturing Intern</h3><p class="org">Kerala Agro Machinery Corporation Ltd<span class="sep"> · </span><span class="org2">Kochi, India</span></p>
 <ul><li>Reduced diesel tiller assembly time 15% through shift-overlap optimization.</li></ul></li>
 </ol>
 </div>
 </section>
 
 <section class="section wrap" aria-labelledby="edu-h">
-<div class="two">
-<div><h2 id="edu-h">Education</h2></div>
-<ol class="timeline">
+<div class="wide">
+<h2 id="edu-h">Education</h2>
+<ol class="edu">
 <li><span class="when">2023 – 2027 (expected)</span><h3>PhD, Manufacturing Engineering</h3><p class="org">Arizona State University · GPA 4.0/4.0 · Fulton Fellow · PhD candidate since April 2026</p><p class="muted">AI-driven manufacturing systems, digital twins and generative models for process monitoring. Coursework includes AI in Additive Manufacturing and Digital Twin–Based Engineering Simulations.</p></li>
 <li><span class="when">2020 – 2022</span><h3>M.S., Industrial Engineering (Industrial Statistics)</h3><p class="org">Arizona State University · GPA 3.78/4.0</p><p class="muted">Statistical learning, regression, design of experiments, advanced quality control, stochastic simulation, supply chain analytics.</p></li>
 <li><span class="when">2015 – 2019</span><h3>B.Tech., Mechanical Engineering</h3><p class="org">Vellore Institute of Technology, India</p><p class="muted">Manufacturing processes, machining and metrology, lean enterprises, operations research. Capstone: injector nozzle design with cavitation analysis.</p></li>
@@ -85,25 +88,25 @@
 </section>
 
 <section class="section wrap" aria-labelledby="sk-h">
-<div class="two">
-<div><h2 id="sk-h">Skills</h2></div>
+<div class="wide">
+<h2 id="sk-h">Skills</h2>
 <div class="skills">
-<p><strong>AI &amp; deep learning:</strong> PyTorch, VQ-VAE, convolutional and complex-valued autoencoders, GANs, diffusion models, transformers, scikit-learn, anomaly detection</p>
-<p><strong>Signal processing:</strong> complex STFT, wavelets, EMD, FFT analysis, audio DSP</p>
-<p><strong>Computer vision:</strong> contour extraction, defect detection, quality inspection, segmentation</p>
-<p><strong>Digital twins &amp; simulation:</strong> Unreal Engine 5, NVIDIA Omniverse, real-time sensor streaming, edge deployment</p>
-<p><strong>Additive manufacturing &amp; robotics:</strong> Meltio wire-laser DED, robotic deposition cells, robot–software integration</p>
-<p><strong>Industrial engineering:</strong> DOE, Six Sigma (DMAIC), SPC, root cause analysis, scheduling, JMP Pro</p>
-<p><strong>Design:</strong> SolidWorks, Fusion 360, ANSYS, AutoCAD</p>
-<p><strong>Programming &amp; data:</strong> Python, MATLAB, SQL, R, C++, pandas, NumPy, Tableau</p>
+<p><strong>AI &amp; deep learning</strong> PyTorch, VQ-VAE, convolutional and complex-valued autoencoders, GANs, diffusion models, transformers, scikit-learn, anomaly detection</p>
+<p><strong>Signal processing</strong> Complex STFT, wavelets, EMD, FFT analysis, audio DSP</p>
+<p><strong>Computer vision</strong> Contour extraction, defect detection, quality inspection, segmentation</p>
+<p><strong>Digital twins &amp; simulation</strong> Unreal Engine 5, NVIDIA Omniverse, real-time sensor streaming, edge deployment</p>
+<p><strong>Additive manufacturing &amp; robotics</strong> Meltio wire-laser DED, robotic deposition cells, robot–software integration</p>
+<p><strong>Industrial engineering</strong> DOE, Six Sigma (DMAIC), SPC, root cause analysis, scheduling, JMP Pro</p>
+<p><strong>Design</strong> SolidWorks, Fusion 360, ANSYS, AutoCAD</p>
+<p><strong>Programming &amp; data</strong> Python, MATLAB, SQL, R, C++, pandas, NumPy, Tableau</p>
 </div>
 </div>
 </section>
 
 <section class="section wrap" aria-labelledby="hon-h">
-<div class="two">
-<div><h2 id="hon-h">Honors &amp; certifications</h2></div>
-<ul>
+<div class="wide">
+<h2 id="hon-h">Honors &amp; certifications</h2>
+<ul class="honors">
 <li><strong>Fulton Fellowship</strong>, Ira A. Fulton Schools of Engineering: competitive four-year PhD award (stipend, tuition and health insurance), nominated by the School of Manufacturing Systems and Networks faculty (2023–2027)</li>
 <li><strong>University Graduate Fellowship</strong>, ASU (2026–2027)</li>
 <li><strong>NSF Travel Award</strong> for presenting at NAMRC 53 (2025)</li>
