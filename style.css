@@ -573,3 +573,13 @@ h1,h2,h3,.tagline,.eyebrow,.stat,.news p,.g-item figcaption{overflow-wrap:break-
 .kit dd{margin:0;color:var(--ink)}
 @media (min-width:56.3125em){.lead-card{grid-template-rows:1fr auto auto 1fr}}
 .g-media img[src*=meltio-space]{object-position:50% 62%}
+/* five cards under the wide one, or five in a gallery: three, then two wider */
+@media (min-width:56.3125em){
+  #work .grid,#software .gallery{grid-template-columns:repeat(6,1fr)}
+  #work .card:not(.lead-card),#software .g-item{grid-column:span 2}
+  #work .card:nth-last-child(-n+2),#software .g-item:nth-last-child(-n+2){grid-column:span 3}
+  #software .g-item:nth-last-child(-n+2) .g-media{aspect-ratio:2.42}
+}
+@media (min-width:40.0625em) and (max-width:56.25em){#work .card:last-child,#software .g-item:last-child{grid-column:1/-1}#software .gallery{grid-template-columns:1fr 1fr}#software .g-item:last-child .g-media{aspect-ratio:3.2}}
+#work .card-pic img[src*=machining-doe]{object-position:50% 75%}
+@media (min-width:40.0625em){.card-pic,.g-media:has(.dia){grid-template-rows:100%}.g-media .dia{position:absolute;inset:0;height:100%;padding:12px}}

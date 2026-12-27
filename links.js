@@ -3,7 +3,6 @@ window.PROJECT_LINKS = {
   "sensor-codec": "https://github.com/allenmoncey/sensor-token-codec",
   "audio-autoencoder": "",
   "tooth-inspection": "",
-  "digital-twin": "",
   "meltio-robotics": "",
   "machining-doe": "",
   "seir-simulator": ""
