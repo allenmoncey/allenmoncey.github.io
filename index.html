@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=d24a5faf">
+<link rel="stylesheet" href="style.css?v=be6bdf3f">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Allen Moncey Varghese", "url": "https://allenmoncey.github.io/", "image": "https://allenmoncey.github.io/images/allen-headshot.jpg", "jobTitle": "PhD candidate, Manufacturing Engineering", "affiliation": {"@type": "CollegeOrUniversity", "name": "Arizona State University"}, "knowsAbout": ["Digital twins", "Machine learning", "Metal additive manufacturing", "Design of experiments"], "sameAs": ["https://www.linkedin.com/in/allen-moncey-varghese-35aa01119", "https://scholar.google.com/citations?user=68sjyZgAAAAJ&hl=en"]}</script>
 </head>
@@ -34,7 +34,7 @@
 <nav class="wrap nav" aria-label="Main">
 <a class="brand" href="index.html">Allen M. Varghese<span>.</span></a>
 <div class="nav-right">
-<ul class="navlinks" id="navlinks"><li><a href="work.html">Work</a></li><li><a href="publications.html">Publications</a></li><li><a href="hardware.html">Hardware</a></li><li><a href="about.html">About</a></li><li><a href="news.html">News</a></li><li><a href="resume.html">Resume</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+<ul class="navlinks" id="navlinks"><li><a href="work.html">Projects</a></li><li><a href="publications.html">Publications</a></li><li><a href="hardware.html">Hardware</a></li><li><a href="about.html">About</a></li><li><a href="news.html">News</a></li><li><a href="resume.html">Resume</a></li><li><a href="#contact">Contact</a></li></ul>
 <button class="theme-btn" type="button" aria-label="Switch to dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
 </div>
@@ -44,14 +44,13 @@
 <div class="wrap">
 <section class="hero-panel" aria-labelledby="hero-h">
 <div class="hero-text">
-<p class="eyebrow">Digital twins · Manufacturing AI</p>
 <h1 id="hero-h">Allen Moncey Varghese</h1>
 <p class="tagline">I keep machines and their digital twins in sync, using real sensor data from the shop floor.</p>
 <p class="areas">Machine sensor &amp; audio AI · Edge-constrained digital twins · Vision inspection · Robotic metal 3D printing (DED) · Industrial statistics &amp; DOE</p>
 <p class="open-to"><span class="dot" aria-hidden="true"></span><span><strong>Open to full-time roles from 2027</strong> in industry and at national labs: applied and research scientist roles in AI for engineering and manufacturing.</span></p>
 <div class="actions">
-<a class="btn primary" href="work.html">See my work</a>
-<a class="btn" href="Allen_Moncey_Varghese_Resume.pdf" download>Download resume</a>
+<a class="btn primary" href="work.html">See my projects</a>
+<a class="btn" href="Allen_Moncey_Varghese_Resume.pdf" download>Download resume (PDF)</a>
 </div>
 </div>
 <div class="hero-id">
@@ -71,11 +70,11 @@
 <section class="featured" aria-labelledby="feat-h">
 <div class="feat-head"><h2 id="feat-h">Selected projects</h2><a href="work.html">All seven projects →</a></div>
 <div class="grid"><article class="card"><div class="card-pic"><img src="images/cards/token-demo.jpg" width="766" height="428" alt="Machine sound, the numbers sent in its place, and the sound rebuilt from them." loading="lazy" decoding="async"></div>
-<h3><a href="sensor-codec.html">AI sensor compression</a></h3>
+<h3><a href="sensor-codec.html">AI sensor compression for digital twins</a></h3>
 <p>Machine sound sent as a short list of numbers and rebuilt by the digital twin. Press play and hear it.</p></article><article class="card"><div class="card-pic"><video src="video/meltio-printing-card.mp4" poster="images/meltio-printing-card.jpg" width="720" height="406" muted playsinline preload="none" data-play aria-label="Metal glowing under the print head as it moves over a steel plate."></video></div>
-<h3><a href="meltio-robotics.html">Robotic metal 3D printing</a></h3>
+<h3><a href="meltio-robotics.html">Robotic wire-laser metal DED cell</a></h3>
 <p>A wire-laser head on an industrial robot, back in service after I traced its faults.</p></article><article class="card"><div class="card-pic"><img src="images/cards/tooth-inspection.jpg?v=2" width="760" height="428" alt="Camera and lights above a bandsaw blade." loading="lazy" decoding="async"></div>
-<h3><a href="tooth-inspection.html">Vision inspection of saw teeth</a></h3>
+<h3><a href="tooth-inspection.html">Vision inspection of bandsaw teeth with M.K. Morse</a></h3>
 <p>Six real saw teeth: see if you can spot the bad ones. Built with M.K. Morse.</p></article></div>
 </section>
 </div>
@@ -91,8 +90,7 @@
 </main>
 <section class="contact" id="contact" aria-labelledby="contact-h">
 <div class="wrap">
-<p class="eyebrow">Contact</p>
-<h2 id="contact-h">Let’s talk.</h2>
+<h2 id="contact-h">Contact</h2>
 <p>I&rsquo;m looking for full-time roles from 2027, in industry and at national labs, anywhere in the US: applied or research scientist work in AI for engineering and manufacturing, simulation and digital twins validated against real data, metal additive manufacturing, and industrial/process engineering.</p>
 <div class="actions">
 <a class="btn" href="mailto:allen.moncey@gmail.com">Email me</a>

@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=d24a5faf">
+<link rel="stylesheet" href="style.css?v=be6bdf3f">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
@@ -33,7 +33,7 @@
 <nav class="wrap nav" aria-label="Main">
 <a class="brand" href="index.html">Allen M. Varghese<span>.</span></a>
 <div class="nav-right">
-<ul class="navlinks" id="navlinks"><li><a href="work.html" aria-current="page">Work</a></li><li><a href="publications.html">Publications</a></li><li><a href="hardware.html">Hardware</a></li><li><a href="about.html">About</a></li><li><a href="news.html">News</a></li><li><a href="resume.html">Resume</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+<ul class="navlinks" id="navlinks"><li><a href="work.html" aria-current="page">Projects</a></li><li><a href="publications.html">Publications</a></li><li><a href="hardware.html">Hardware</a></li><li><a href="about.html">About</a></li><li><a href="news.html">News</a></li><li><a href="resume.html">Resume</a></li><li><a href="#contact">Contact</a></li></ul>
 <button class="theme-btn" type="button" aria-label="Switch to dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
 </div>
@@ -42,13 +42,16 @@
 <main id="main" class="wrap">
 <p class="crumb"><a href="work.html">← All projects</a></p>
 <header class="case-head">
-<p class="eyebrow">Machine learning · Digital twins</p>
 <h1>AI sensor compression for digital twins</h1>
 <p class="lead">An AI model that shrinks machine sound data so a digital twin can receive it in real time, and lets low-cost sensors stand in for high-end ones.</p>
-<figure class="fig fig-top" id="fig-1"><a href="images/codec-framework.png"><img src="images/codec-framework.png" width="1600" height="448" alt="Diagram: machine sensors feed an edge device, where high-rate data is downsampled or low-rate data is sent as is, through the cloud to the digital twin, which reconstructs high-fidelity sensor data." decoding="async"></a><figcaption><span class="fig-n">Fig. 1</span> Sensor data flowing through the framework: downsampling for bandwidth limits, upsampling for low-cost hardware. Figure 1, Varghese, Starly &amp; Iquebal, <a href="https://doi.org/10.1016/j.mfglet.2026.08.060"><em>Manufacturing Letters</em> 49 (2026)</a>, <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</figcaption></figure>
-<dl class="tldr"><div><dt>Problem</dt><dd>Digital twins need live, detailed machine data, but factory networks can&rsquo;t carry it from hundreds of sensors, and sensors that capture it cost $1,000–5,000 per channel.</dd></div><div><dt>What I built</dt><dd>An AI model with two modes: one shrinks high-quality sensor data before it is sent; the other rebuilds full-quality 22 kHz audio from a low-cost sensor&rsquo;s 1 kHz signal.</dd></div><div><dt>Result</dt><dd>Rebuilt audio meets the high-fidelity bar, beats standard interpolation and takes about 36 ms per second of sound.</dd></div><div><dt>Why it matters</dt><dd>Plants could feed digital twins detailed data over existing networks with cheaper sensors. Peer-reviewed in <em>Manufacturing Letters</em> (2026).</dd></div></dl>
+<dl class="tldr"><div><dt>Problem</dt><dd>Digital twins need live, detailed machine data, but factory networks can&rsquo;t carry it from hundreds of sensors, and sensors that capture it cost $1,000–5,000 per channel.</dd></div><div><dt>What I built</dt><dd>An AI model with two modes: one shrinks high-quality sensor data before it is sent; the other rebuilds full-quality 22 kHz audio from a low-cost sensor&rsquo;s 1 kHz signal.</dd></div><div><dt>Result</dt><dd>Rebuilt audio meets the high-fidelity bar, beats standard interpolation and takes about 36 ms per second of sound.</dd></div></dl>
 <dl class="case-meta"><div><dt>Role</dt><dd>First author; framework design, training, evaluation</dd></div><div><dt>When</dt><dd>2023 – 2026, ASU</dd></div><div><dt>Published</dt><dd>Manufacturing Letters 49 (2026), NAMRC 54</dd></div></dl>
 </header>
+<section class="replay" data-replay aria-labelledby="replay-h">
+<h2 id="replay-h">From cheap sensor to full sound</h2>
+<p>Follow one second of machine sound through the model in five steps.</p>
+<p class="tip">Spectra and signal parts are read from Figures 4 and 8 of my <a href="https://doi.org/10.1016/j.mfglet.2026.08.060">2026 paper</a>, using its best model (WD-256-64). Step 3 shows the paper&rsquo;s example signal. The patterns that light up in step 4 are only an illustration.</p>
+</section>
 <section class="codec" aria-labelledby="codec-h">
 <h2 id="codec-h">Watch sound become numbers</h2>
 <p>Ten seconds of a real CNC mill. The sensor side turns the sound into a short list of numbers, sends only those, and the digital twin rebuilds the sound from them.</p>
@@ -66,26 +69,31 @@
 </section>
 <div class="case-body">
 <article>
-<h2>The problem</h2>
+<h2>Results</h2>
+<div class="results"><div><strong>37.8 dB</strong><span>signal quality of rebuilt audio (PSNR); the paper treats above 30 dB as high fidelity</span></div><div><strong>35.2 vs 34.4 dB</strong><span>rebuilding 22 kHz audio from a 1 kHz sensor: my model vs the best standard method (sinc interpolation)</span></div><div><strong>2.4× closer</strong><span>to the real audio than my earlier model, by Fréchet Audio Distance (3.18 vs 7.69; lower is better)</span></div><div><strong>≈ 36 ms</strong><span>to process one second of audio</span></div></div>
+<p>Wavelets worked better than frequency bands in both modes, and a 256-entry codebook beat a 512-entry one. In upsampling mode the sensor sends 16 kbps instead of the 352.8 kbps of raw 22 kHz audio: 22 times less data.</p>
+<details class="more">
+<summary>Full details: method, figures and my role</summary>
+<h3>The problem</h3>
 <p>A digital twin is only as current as the sensor data it receives, and two things stop high-frequency data from reaching it:</p>
 <ul>
 <li><strong>Network bandwidth.</strong> A hundred vibration sensors sampling at 50 kHz need about 160 Mbps for raw data alone. Industrial Wi-Fi delivers 100&ndash;300 Mbps in practice, so the sensors can use up most of the network or overload it.</li>
 <li><strong>Edge hardware.</strong> Industrial data-acquisition channels that sample at 50–100 kHz cost $1,000–5,000 each. The $50–200 microcontroller devices a plant can afford at scale capture much lower rates and miss the high-frequency signatures of tool wear and bearing faults.</li>
 </ul>
 
-<h3>Hear what a low-cost sensor misses</h3>
+<h4>Hear what a low-cost sensor misses</h4>
 <p>The same 10 seconds of CNC milling, as a 22 kHz microphone records it and as a 1 kHz sensor would. Headphones help. The pictures show pitch from 0 to 11 kHz, bottom to top: at 1 kHz, everything above 500 Hz is gone.</p>
 <div class="fig-pair"><figure class="clip"><img src="images/spectrum-cnc-sample-1.jpg" width="800" height="360" alt="Spectrogram of the original clip, with sound at every pitch up to 11 kHz." loading="lazy" decoding="async"><figcaption><strong>22 kHz recording.</strong> The original sound.</figcaption><audio controls preload="none" src="audio/cnc-sample-1.wav" aria-label="22 kHz recording."></audio></figure><figure class="clip"><img src="images/spectrum-cnc-sample-1-as-1khz.jpg" width="800" height="360" alt="Spectrogram of the 1 kHz version, empty except for a thin band at the bottom." loading="lazy" decoding="async"><figcaption><strong>1 kHz version.</strong> The same clip reduced to 1,000 samples a second.</figcaption><audio controls preload="none" src="audio/cnc-sample-1-as-1khz.wav" aria-label="1 kHz version."></audio></figure></div>
 <p class="muted">Clip from my <a href="https://github.com/allenmoncey1/Machining-Data">machining audio samples on GitHub</a>.</p>
 
-<h2>Approach</h2>
+<h3>Approach</h3>
 <p>I built a <strong>VQ-VAE</strong> (vector-quantized variational autoencoder): a neural network that compresses each second of signal into a short list of entries from a learned dictionary, called the <em>codebook</em>, and rebuilds the signal from that list. The entries, or tokens, are small enough to send over a busy network. The model has two modes:</p>
 <ul>
 <li><strong>Downsampling mode (limited bandwidth).</strong> A good sensor records 22.05 kHz audio. Only the tokens are sent, and the digital twin rebuilds the full signal.</li>
 <li><strong>Upsampling mode (low-cost hardware).</strong> A cheap sensor sends a 1 kHz signal, and the model rebuilds a 22.05 kHz signal, including sound above what the sensor can capture.</li>
 </ul>
 <div class="net" role="group" aria-labelledby="net-h">
-<h3 id="net-h">How many sensors fit on the network?</h3>
+<h4 id="net-h">How many sensors fit on the network?</h4>
 <p>Factory Wi-Fi delivers 100&ndash;300 Mbps in practice. Move the slider to add audio sensors.</p>
 <label class="net-pick" for="net-n"><span>Sensors: <output for="net-n">300</output></span><input id="net-n" type="range" min="10" max="1000" step="10" value="300"></label>
 <div class="net-bars">
@@ -97,13 +105,15 @@
 </div>
 <p>I compared two ways of splitting the signal before encoding (frequency bands and wavelets) and five model sizes. Each trained on my <a href="machining-doe.html">4-hour CNC audio dataset</a> for 500 passes over the data, about 8 hours on an NVIDIA RTX A6000.</p>
 <p><strong>Which mode to use:</strong> good sensors on a limited network use downsampling; low-cost sensors on an adequate network use upsampling; a mixed plant can use both, chosen machine by machine.</p>
-<figure class="fig" id="fig-2"><a href="images/codec-architecture.png"><img src="images/codec-architecture.png" width="1110" height="726" alt="VQ-VAE architecture: a 1D convolutional encoder, a vector quantizer that picks the nearest codebook entry, and a 1D convolutional decoder." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 2</span> VQ-VAE architecture: encoder, vector quantizer and decoder. Figure 2, Varghese, Starly &amp; Iquebal, <a href="https://doi.org/10.1016/j.mfglet.2026.08.060"><em>Manufacturing Letters</em> 49 (2026)</a>, <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</figcaption></figure><figure class="fig" id="fig-3"><a href="images/codec-training-pipeline.png"><img src="images/codec-training-pipeline.png" width="1600" height="320" alt="Training pipeline: a one-second raw waveform is decomposed, split, encoded, quantized, decoded and reconstructed to a 22.05 kHz waveform." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 3</span> Training pipeline for both modes. Slide from Varghese, Starly &amp; Iquebal, NAMRC 54 presentation (2026).</figcaption></figure>
-<h2>Results</h2>
-<div class="results"><div><strong>37.8 dB</strong><span>signal quality of rebuilt audio (PSNR); the paper treats above 30 dB as high fidelity</span></div><div><strong>35.2 vs 34.4 dB</strong><span>rebuilding 22 kHz audio from a 1 kHz sensor: my model vs the best standard method (sinc interpolation)</span></div><div><strong>2.4× closer</strong><span>to the real audio than my earlier model, by Fréchet Audio Distance (3.18 vs 7.69; lower is better)</span></div><div><strong>≈ 36 ms</strong><span>to process one second of audio</span></div></div>
-<p>Wavelets worked better than frequency bands in both modes, and a 256-entry codebook beat a 512-entry one. In upsampling mode the sensor sends 16 kbps instead of the 352.8 kbps of raw 22 kHz audio: 22 times less data.</p>
+<figure class="fig" id="fig-1"><a href="images/codec-architecture.png"><img src="images/codec-architecture.png" width="1110" height="726" alt="VQ-VAE architecture: a 1D convolutional encoder, a vector quantizer that picks the nearest codebook entry, and a 1D convolutional decoder." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 1</span> VQ-VAE architecture: encoder, vector quantizer and decoder. Figure 2, Varghese, Starly &amp; Iquebal, <a href="https://doi.org/10.1016/j.mfglet.2026.08.060"><em>Manufacturing Letters</em> 49 (2026)</a>, <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</figcaption></figure><figure class="fig" id="fig-2"><a href="images/codec-training-pipeline.png"><img src="images/codec-training-pipeline.png" width="1600" height="320" alt="Training pipeline: a one-second raw waveform is decomposed, split, encoded, quantized, decoded and reconstructed to a 22.05 kHz waveform." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 2</span> Training pipeline for both modes. Slide from Varghese, Starly &amp; Iquebal, NAMRC 54 presentation (2026).</figcaption></figure>
+<figure class="fig" id="fig-3"><a href="images/codec-framework.png"><img src="images/codec-framework.png" width="1600" height="448" alt="Diagram: machine sensors feed an edge device, where high-rate data is downsampled or low-rate data is sent as is, through the cloud to the digital twin, which reconstructs high-fidelity sensor data." decoding="async"></a><figcaption><span class="fig-n">Fig. 3</span> Sensor data flowing through the framework: downsampling for bandwidth limits, upsampling for low-cost hardware. Figure 1, Varghese, Starly &amp; Iquebal, <a href="https://doi.org/10.1016/j.mfglet.2026.08.060"><em>Manufacturing Letters</em> 49 (2026)</a>, <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</figcaption></figure>
+<h3>More figures</h3>
 <figure class="fig" id="fig-4"><a href="images/codec-downsampling-fft.png"><img src="images/codec-downsampling-fft.png" width="1600" height="342" alt="Three FFT plots comparing the original machining audio with reconstructions from the WD-256-128 and FB-512-64 models." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 4</span> Downsampling mode: FFT of the original signal and of reconstructions from the best wavelet (WD-256-128) and frequency-band (FB-512-64) models. Figure 7, Varghese, Starly &amp; Iquebal, <a href="https://doi.org/10.1016/j.mfglet.2026.08.060"><em>Manufacturing Letters</em> 49 (2026)</a>, <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</figcaption></figure><figure class="fig" id="fig-5"><a href="images/codec-upsampling-fft.png"><img src="images/codec-upsampling-fft.png" width="1600" height="982" alt="Four FFT plots: original 22.05 kHz signal, sinc interpolation from 1 kHz, and reconstructions from the WD-256-64 and FB-512-64 models." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 5</span> Upsampling mode (1 kHz → 22.05 kHz): original signal, sinc interpolation and the best models. Figure 8, Varghese, Starly &amp; Iquebal, <a href="https://doi.org/10.1016/j.mfglet.2026.08.060"><em>Manufacturing Letters</em> 49 (2026)</a>, <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</figcaption></figure>
-<h2>My role</h2>
+<h3>Why it matters</h3>
+<p>Plants could feed digital twins detailed data over existing networks with cheaper sensors. Peer-reviewed in <em>Manufacturing Letters</em> (2026).</p>
+<h3>My role</h3>
 <p>First author. I designed the framework and both operating modes, implemented the decompositions and models, ran the configuration study and baselines, and wrote the paper with my advisors, Dr. Binil Starly and Dr. Ashif Iquebal.</p>
+</details>
 </article>
 <aside class="side" aria-label="Project details">
 <div class="panel"><h3>Tools &amp; methods</h3><ul class="chips"><li>Python</li><li>PyTorch</li><li>VQ-VAE</li><li>Wavelet decomposition</li><li>FFT band filtering</li><li>torchaudio</li><li>PSNR / SSIM / FAD</li></ul></div>
@@ -116,6 +126,18 @@
 <a href="audio-autoencoder.html">Complex-valued autoencoder for machinery audio →</a>
 </nav>
 </main>
+<section class="contact" id="contact" aria-labelledby="contact-h">
+<div class="wrap">
+<h2 id="contact-h">Contact</h2>
+<p>I&rsquo;m looking for full-time roles from 2027, in industry and at national labs, anywhere in the US: applied or research scientist work in AI for engineering and manufacturing, simulation and digital twins validated against real data, metal additive manufacturing, and industrial/process engineering.</p>
+<div class="actions">
+<a class="btn" href="mailto:allen.moncey@gmail.com">Email me</a>
+<a class="btn" href="https://www.linkedin.com/in/allen-moncey-varghese-35aa01119" rel="me">LinkedIn</a>
+<a class="btn" href="https://scholar.google.com/citations?user=68sjyZgAAAAJ&amp;hl=en" rel="me">Google Scholar</a>
+<a class="btn" href="Allen_Moncey_Varghese_Resume.pdf" download>Download resume (PDF)</a>
+</div>
+</div>
+</section>
 <footer class="site-footer">
 <div class="wrap"><span>&copy; <span id="year">2026</span> Allen Moncey Varghese</span><span><a href="mailto:allen.moncey@gmail.com">allen.moncey@gmail.com</a> · <a href="https://www.linkedin.com/in/allen-moncey-varghese-35aa01119" rel="me">LinkedIn</a> · <a href="https://scholar.google.com/citations?user=68sjyZgAAAAJ&amp;hl=en" rel="me">Google Scholar</a></span></div>
 </footer>
@@ -123,5 +145,7 @@
 <script src="main.js?v=439633a7"></script>
 <script src="demos.js?v=6fc4d418"></script>
 <script src="codec-demo.js?v=7e84826f"></script>
+<script src="replay.js?v=996f0998"></script>
+<script src="replay-codec.js?v=ca0ca70f"></script>
 </body>
 </html>

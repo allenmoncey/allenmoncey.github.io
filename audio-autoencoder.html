@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=d24a5faf">
+<link rel="stylesheet" href="style.css?v=be6bdf3f">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
@@ -33,7 +33,7 @@
 <nav class="wrap nav" aria-label="Main">
 <a class="brand" href="index.html">Allen M. Varghese<span>.</span></a>
 <div class="nav-right">
-<ul class="navlinks" id="navlinks"><li><a href="work.html" aria-current="page">Work</a></li><li><a href="publications.html">Publications</a></li><li><a href="hardware.html">Hardware</a></li><li><a href="about.html">About</a></li><li><a href="news.html">News</a></li><li><a href="resume.html">Resume</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+<ul class="navlinks" id="navlinks"><li><a href="work.html" aria-current="page">Projects</a></li><li><a href="publications.html">Publications</a></li><li><a href="hardware.html">Hardware</a></li><li><a href="about.html">About</a></li><li><a href="news.html">News</a></li><li><a href="resume.html">Resume</a></li><li><a href="#contact">Contact</a></li></ul>
 <button class="theme-btn" type="button" aria-label="Switch to dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
 </div>
@@ -42,16 +42,18 @@
 <main id="main" class="wrap">
 <p class="crumb"><a href="work.html">← All projects</a></p>
 <header class="case-head">
-<p class="eyebrow">Generative models · Audio</p>
 <h1>Complex-valued autoencoder for machinery audio</h1>
 <p class="lead">A neural network that learns to rebuild CNC machine sound, so virtual factories and VR training can sound like the real machine.</p>
-<figure class="fig fig-top" id="fig-1"><a href="images/audio-digital-twin-uses.jpg"><img src="images/audio-digital-twin-uses.jpg" width="1600" height="502" alt="Diagram showing synthetic machine audio used in a digital twin for VR, root cause analysis and predictive maintenance." decoding="async"></a><figcaption><span class="fig-n">Fig. 1</span> Where generated machine audio fits in a digital twin. Figure 1, Varghese, Starly &amp; Iquebal, <a href="https://doi.org/10.1016/j.mfglet.2025.06.166"><em>Manufacturing Letters</em> 44 (2025)</a>, <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</figcaption></figure>
-<dl class="tldr"><div><dt>Problem</dt><dd>Virtual factories and VR training show machines but rarely sound like them, and there is little machine audio to train AI on.</dd></div><div><dt>What I built</dt><dd>A neural network that learns to compress and rebuild machining sound, keeping both its loudness and phase.</dd></div><div><dt>Result</dt><dd>Rebuilt recorded machining sound almost exactly after 6 hours of training on 4 hours of audio.</dd></div><div><dt>Why it matters</dt><dd>A first step toward generating realistic machine sound for operator training and sound-based fault spotting. Peer-reviewed in <em>Manufacturing Letters</em> (2025).</dd></div></dl>
+<dl class="tldr"><div><dt>Problem</dt><dd>Virtual factories and VR training show machines but rarely sound like them, and there is little machine audio to train AI on.</dd></div><div><dt>What I built</dt><dd>A neural network that learns to compress and rebuild machining sound, keeping both its loudness and phase.</dd></div><div><dt>Result</dt><dd>Rebuilt recorded machining sound almost exactly after 6 hours of training on 4 hours of audio.</dd></div></dl>
 <dl class="case-meta"><div><dt>Role</dt><dd>First author; model design, training, evaluation</dd></div><div><dt>When</dt><dd>2023 – 2025, ASU</dd></div><div><dt>Published</dt><dd>Manufacturing Letters 44 (2025), NAMRC 53</dd></div></dl>
 </header>
+<section class="replay" data-replay aria-labelledby="replay-h">
+<h2 id="replay-h">From sound to numbers and back</h2>
+<p>Follow one clip of machine sound through the network in six steps.</p>
+<p class="tip">Steps 1 and 2 use a clip from my recordings. The training curve, waveforms and spectra are from Figures 7, 8 and 9 of my <a href="https://doi.org/10.1016/j.mfglet.2025.06.166">2025 paper</a>.</p>
+</section>
 <section class="listen" aria-labelledby="listen-h">
 <div class="listen-text">
-<p class="eyebrow">Try it</p>
 <h2 id="listen-h">Hear what a cheap sensor misses</h2>
 <p>This is a real CNC mill from the dataset behind this project. Play it, then switch sensors and watch most of the sound disappear. My next model, from 2026, is trained to rebuild it.</p>
 <fieldset class="ears"><legend>Listen with</legend>
@@ -69,9 +71,14 @@
 </section>
 <div class="case-body">
 <article>
-<h2>The problem</h2>
+<h2>Results</h2>
+<div class="results"><div><strong>8 × 10⁻⁴</strong><span>error rebuilding recorded audio (mean squared error, 1,000 clips)</span></div><div><strong>≈ 0.20</strong><span>error of newly generated audio (20 clips)</span></div><div><strong>6 hours</strong><span>to train; about 4–5 hours to retrain</span></div><div><strong>0.74 → 1.48 s</strong><span>clip length doubled by a second decoder</span></div></div>
+<p>The rebuilt audio reproduced most of the frequencies in the real recordings. A second decoder with skip connections doubled the clip length and lowered the generated-audio error to about 0.11 after 24 hours of training. The model needs little data, but it is not yet fast enough for real-time use. I presented the work at NAMRC 53 with an NSF Travel Award.</p>
+<details class="more">
+<summary>Full details: method, figures and my role</summary>
+<h3>The problem</h3>
 <p>Virtual factories already use cameras, thermal sensors and vibration data, but almost none use sound, even though machinists and monitoring systems rely on it to catch tool wear and spindle problems early. Generating realistic machine audio for each process condition would let a virtual factory or VR trainer sound like the real shop floor. Unlike speech and music, though, there is very little machinery audio to train on, so the model has to learn from a small dataset.</p>
-<h2>Approach</h2>
+<h3>Approach</h3>
 <p>I designed an <strong>autoencoder</strong>, a neural network that compresses data and then rebuilds it. It works on the sound&rsquo;s <strong>short-time Fourier transform (STFT)</strong>, a time–frequency picture of the audio made of complex numbers. Feeding the real and imaginary parts in as two channels lets the network learn loudness and phase together, so its output converts straight back to sound.</p>
 <ol class="flow">
 <li>Cut the recording into 0.74-second clips and compute each clip&rsquo;s STFT.</li>
@@ -80,13 +87,15 @@
 <li>Compare real and rebuilt audio in time and frequency.</li>
 </ol>
 <p>Training used my <a href="machining-doe.html">4-hour CNC audio dataset</a> on an NVIDIA RTX A6000 workstation.</p>
-<figure class="fig" id="fig-2"><a href="images/audio-complex-ae-training.png"><img src="images/audio-complex-ae-training.png" width="1600" height="532" alt="Pipeline: waveform to STFT, split into real and imaginary components, concatenated, passed through encoder and decoder, split again and inverted to a decoded waveform." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 2</span> Training pipeline: the STFT’s real and imaginary parts become two input channels, and the decoded output is inverted back to audio. Figure 4, Varghese, Starly &amp; Iquebal, <a href="https://doi.org/10.1016/j.mfglet.2025.06.166"><em>Manufacturing Letters</em> 44 (2025)</a>, <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</figcaption></figure>
-<h2>Results</h2>
-<div class="results"><div><strong>8 × 10⁻⁴</strong><span>error rebuilding recorded audio (mean squared error, 1,000 clips)</span></div><div><strong>≈ 0.20</strong><span>error of newly generated audio (20 clips)</span></div><div><strong>6 hours</strong><span>to train; about 4–5 hours to retrain</span></div><div><strong>0.74 → 1.48 s</strong><span>clip length doubled by a second decoder</span></div></div>
-<p>The rebuilt audio reproduced most of the frequencies in the real recordings. A second decoder with skip connections doubled the clip length and lowered the generated-audio error to about 0.11 after 24 hours of training. The model needs little data, but it is not yet fast enough for real-time use. I presented the work at NAMRC 53 with an NSF Travel Award.</p>
+<figure class="fig" id="fig-1"><a href="images/audio-complex-ae-training.png"><img src="images/audio-complex-ae-training.png" width="1600" height="532" alt="Pipeline: waveform to STFT, split into real and imaginary components, concatenated, passed through encoder and decoder, split again and inverted to a decoded waveform." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 1</span> Training pipeline: the STFT’s real and imaginary parts become two input channels, and the decoded output is inverted back to audio. Figure 4, Varghese, Starly &amp; Iquebal, <a href="https://doi.org/10.1016/j.mfglet.2025.06.166"><em>Manufacturing Letters</em> 44 (2025)</a>, <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</figcaption></figure>
+<figure class="fig" id="fig-2"><a href="images/audio-digital-twin-uses.jpg"><img src="images/audio-digital-twin-uses.jpg" width="1600" height="502" alt="Diagram showing synthetic machine audio used in a digital twin for VR, root cause analysis and predictive maintenance." decoding="async"></a><figcaption><span class="fig-n">Fig. 2</span> Where generated machine audio fits in a digital twin. Figure 1, Varghese, Starly &amp; Iquebal, <a href="https://doi.org/10.1016/j.mfglet.2025.06.166"><em>Manufacturing Letters</em> 44 (2025)</a>, <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</figcaption></figure>
+<h3>More figures</h3>
 <figure class="fig" id="fig-3"><a href="images/audio-real-vs-decoded.png"><img src="images/audio-real-vs-decoded.png" width="1600" height="393" alt="Overlay of real and decoded audio waveforms over 10 ms, and FFTs of real and decoded audio." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 3</span> Real vs decoded audio in time and frequency. Slide from Varghese, Starly &amp; Iquebal, NAMRC 53 presentation (2025).</figcaption></figure><figure class="fig" id="fig-4"><a href="images/audio-fft-real-vs-decoded.png"><img src="images/audio-fft-real-vs-decoded.png" width="1600" height="1083" alt="FFT plots of real machining audio and audio decoded by the autoencoder for the same process condition." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 4</span> Frequency spectrum of real audio and decoded audio for the same process condition. Figure 9, Varghese, Starly &amp; Iquebal, <a href="https://doi.org/10.1016/j.mfglet.2025.06.166"><em>Manufacturing Letters</em> 44 (2025)</a>, <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</figcaption></figure><figure class="fig" id="fig-5"><a href="images/audio-msec2025-poster.jpg"><img src="images/audio-msec2025-poster.jpg" width="1632" height="1224" alt="Conference poster titled Complex Value Autoencoder for Machinery Audio Generation, with sections on digital twins, the proposed STFT autoencoder, the CNC audio dataset, experimental setup and results." loading="lazy" decoding="async"></a><figcaption><span class="fig-n">Fig. 5</span> My poster at MSEC 2025 / NAMRC 53, Greenville, South Carolina (June 2025). <a href="msec-2025-audio-autoencoder-poster.pdf">Full poster (PDF)</a>.</figcaption></figure>
-<h2>My role</h2>
+<h3>Why it matters</h3>
+<p>A first step toward generating realistic machine sound for operator training and sound-based fault spotting. Peer-reviewed in <em>Manufacturing Letters</em> (2025).</p>
+<h3>My role</h3>
 <p>First author. I built the model, the data pipeline and the experiments, and wrote the paper with Dr. Binil Starly and Dr. Ashif Iquebal.</p>
+</details>
 </article>
 <aside class="side" aria-label="Project details">
 <div class="panel"><h3>Tools &amp; methods</h3><ul class="chips"><li>Python</li><li>PyTorch</li><li>Convolutional autoencoders</li><li>Complex STFT</li><li>Audio DSP</li></ul></div>
@@ -99,11 +108,25 @@
 <a href="meltio-robotics.html">Robotic wire-laser metal DED cell →</a>
 </nav>
 </main>
+<section class="contact" id="contact" aria-labelledby="contact-h">
+<div class="wrap">
+<h2 id="contact-h">Contact</h2>
+<p>I&rsquo;m looking for full-time roles from 2027, in industry and at national labs, anywhere in the US: applied or research scientist work in AI for engineering and manufacturing, simulation and digital twins validated against real data, metal additive manufacturing, and industrial/process engineering.</p>
+<div class="actions">
+<a class="btn" href="mailto:allen.moncey@gmail.com">Email me</a>
+<a class="btn" href="https://www.linkedin.com/in/allen-moncey-varghese-35aa01119" rel="me">LinkedIn</a>
+<a class="btn" href="https://scholar.google.com/citations?user=68sjyZgAAAAJ&amp;hl=en" rel="me">Google Scholar</a>
+<a class="btn" href="Allen_Moncey_Varghese_Resume.pdf" download>Download resume (PDF)</a>
+</div>
+</div>
+</section>
 <footer class="site-footer">
 <div class="wrap"><span>&copy; <span id="year">2026</span> Allen Moncey Varghese</span><span><a href="mailto:allen.moncey@gmail.com">allen.moncey@gmail.com</a> · <a href="https://www.linkedin.com/in/allen-moncey-varghese-35aa01119" rel="me">LinkedIn</a> · <a href="https://scholar.google.com/citations?user=68sjyZgAAAAJ&amp;hl=en" rel="me">Google Scholar</a></span></div>
 </footer>
 <script src="links.js?v=282bf112"></script>
 <script src="main.js?v=439633a7"></script>
 <script src="home.js?v=0835832c"></script>
+<script src="replay.js?v=996f0998"></script>
+<script src="replay-audio.js?v=6e2d76f4"></script>
 </body>
 </html>

@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=d24a5faf">
+<link rel="stylesheet" href="style.css?v=be6bdf3f">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
@@ -33,7 +33,7 @@
 <nav class="wrap nav" aria-label="Main">
 <a class="brand" href="index.html">Allen M. Varghese<span>.</span></a>
 <div class="nav-right">
-<ul class="navlinks" id="navlinks"><li><a href="work.html" aria-current="page">Work</a></li><li><a href="publications.html">Publications</a></li><li><a href="hardware.html">Hardware</a></li><li><a href="about.html">About</a></li><li><a href="news.html">News</a></li><li><a href="resume.html">Resume</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+<ul class="navlinks" id="navlinks"><li><a href="work.html" aria-current="page">Projects</a></li><li><a href="publications.html">Publications</a></li><li><a href="hardware.html">Hardware</a></li><li><a href="about.html">About</a></li><li><a href="news.html">News</a></li><li><a href="resume.html">Resume</a></li><li><a href="#contact">Contact</a></li></ul>
 <button class="theme-btn" type="button" aria-label="Switch to dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
 </div>
@@ -42,19 +42,22 @@
 <main id="main" class="wrap">
 <p class="crumb"><a href="work.html">← All projects</a></p>
 <header class="case-head">
-<p class="eyebrow">Digital twins · VR</p>
 <h1>Machining-center digital twin in Unreal Engine 5</h1>
 <p class="lead">3D models of machining centers brought into Unreal Engine 5.1 for virtual-reality tool-failure scenarios.</p>
-<figure class="fig fig-top" id="fig-1"><svg class="dia" viewBox="0 0 380 192" role="img" aria-label="Workflow: machining-center model in Fusion 360, imported into Unreal Engine 5.1, then used for tool-failure scenarios in VR."><rect x="6" y="60" width="104" height="72" rx="8"/><text x="58.0" y="93.0">CAD model</text><text class="s" x="58.0" y="111.0">Fusion 360</text><path d="M112 96L134 96M125.9 92.1L134 96L125.9 99.9"/><rect x="136" y="60" width="108" height="72" rx="8"/><text x="190.0" y="93.0">Live scene</text><text class="s" x="190.0" y="111.0">Unreal 5.1</text><path d="M246 96L268 96M259.9 92.1L268 96L259.9 99.9"/><rect x="270" y="60" width="104" height="72" rx="8"/><text x="322.0" y="93.0">Tool failure</text><text class="s" x="322.0" y="111.0">in VR</text></svg><figcaption><span class="fig-n">Fig. 1</span> From CAD model to virtual-reality scenario.</figcaption></figure>
-<dl class="tldr"><div><dt>Problem</dt><dd>Tool failures on machining centers are costly and unsafe to reproduce on real machines.</dd></div><div><dt>What I built</dt><dd>3D models of machining centers in Fusion 360, brought into Unreal Engine 5.1 with virtual-reality tool-failure scenarios.</dd></div><div><dt>Result</dt><dd>Used to simulate and analyze tool failures and to inform prevention on the physical machines.</dd></div><div><dt>Why it matters</dt><dd>Engineers and operators can study failures safely, without risking a real machine.</dd></div></dl>
+<dl class="tldr"><div><dt>Problem</dt><dd>Tool failures on machining centers are costly and unsafe to reproduce on real machines.</dd></div><div><dt>What I built</dt><dd>3D models of machining centers in Fusion 360, brought into Unreal Engine 5.1 with virtual-reality tool-failure scenarios.</dd></div><div><dt>Result</dt><dd>Used to simulate and analyze tool failures and to inform prevention on the physical machines.</dd></div></dl>
 <dl class="case-meta"><div><dt>Role</dt><dd>CAD modeling, engine integration, simulation</dd></div><div><dt>When</dt><dd>Nov 2022 – Aug 2023, ASU</dd></div><div><dt>Advisor</dt><dd>Dr. Ashif Iquebal</dd></div></dl>
+<figure class="fig fig-top" id="fig-1"><svg class="dia" viewBox="0 0 380 192" role="img" aria-label="Workflow: machining-center model in Fusion 360, imported into Unreal Engine 5.1, then used for tool-failure scenarios in VR."><rect x="6" y="60" width="104" height="72" rx="8"/><text x="58.0" y="93.0">CAD model</text><text class="s" x="58.0" y="111.0">Fusion 360</text><path d="M112 96L134 96M125.9 92.1L134 96L125.9 99.9"/><rect x="136" y="60" width="108" height="72" rx="8"/><text x="190.0" y="93.0">Live scene</text><text class="s" x="190.0" y="111.0">Unreal 5.1</text><path d="M246 96L268 96M259.9 92.1L268 96L259.9 99.9"/><rect x="270" y="60" width="104" height="72" rx="8"/><text x="322.0" y="93.0">Tool failure</text><text class="s" x="322.0" y="111.0">in VR</text></svg><figcaption><span class="fig-n">Fig. 1</span> From CAD model to virtual-reality scenario.</figcaption></figure>
 </header>
 <div class="case-body">
 <article>
-<h2>The problem</h2>
+<h2>Results</h2>
+<p>The scenarios gave a safe way to study how tools fail, and the findings fed back into failure prevention on the real machines.</p>
+<details class="more">
+<summary>Full details: method, figures and my role</summary>
+<h3>The problem</h3>
 <p>Tool failures on machining centers are costly and unsafe to reproduce on purpose. A virtual replica lets engineers and operators study those scenarios without risking a real machine.</p>
 
-<h2>Approach</h2>
+<h3>Approach</h3>
 <ol class="flow">
 <li>Model machining centers in Autodesk Fusion 360.</li>
 <li>Import and integrate the models into Unreal Engine 5.1 for real-time experiments.</li>
@@ -62,11 +65,11 @@
 <li>Use the scenarios to analyze failures and inform prevention strategies for the physical machines.</li>
 </ol>
 
-<h2>Results</h2>
-<p>The scenarios gave a safe way to study how tools fail, and the findings fed back into failure prevention on the real machines.</p>
-
-<h2>My role</h2>
+<h3>Why it matters</h3>
+<p>Engineers and operators can study failures safely, without risking a real machine.</p>
+<h3>My role</h3>
 <p>I built the CAD models, integrated them into Unreal Engine and designed the tool-failure simulations.</p>
+</details>
 </article>
 <aside class="side" aria-label="Project details">
 <div class="panel"><h3>Tools &amp; methods</h3><ul class="chips"><li>Unreal Engine 5.1</li><li>VR</li><li>Autodesk Fusion 360</li><li>3D CAD</li></ul></div>
@@ -79,6 +82,18 @@
 <a href="machining-doe.html">4-hour CNC audio dataset by design of experiments →</a>
 </nav>
 </main>
+<section class="contact" id="contact" aria-labelledby="contact-h">
+<div class="wrap">
+<h2 id="contact-h">Contact</h2>
+<p>I&rsquo;m looking for full-time roles from 2027, in industry and at national labs, anywhere in the US: applied or research scientist work in AI for engineering and manufacturing, simulation and digital twins validated against real data, metal additive manufacturing, and industrial/process engineering.</p>
+<div class="actions">
+<a class="btn" href="mailto:allen.moncey@gmail.com">Email me</a>
+<a class="btn" href="https://www.linkedin.com/in/allen-moncey-varghese-35aa01119" rel="me">LinkedIn</a>
+<a class="btn" href="https://scholar.google.com/citations?user=68sjyZgAAAAJ&amp;hl=en" rel="me">Google Scholar</a>
+<a class="btn" href="Allen_Moncey_Varghese_Resume.pdf" download>Download resume (PDF)</a>
+</div>
+</div>
+</section>
 <footer class="site-footer">
 <div class="wrap"><span>&copy; <span id="year">2026</span> Allen Moncey Varghese</span><span><a href="mailto:allen.moncey@gmail.com">allen.moncey@gmail.com</a> · <a href="https://www.linkedin.com/in/allen-moncey-varghese-35aa01119" rel="me">LinkedIn</a> · <a href="https://scholar.google.com/citations?user=68sjyZgAAAAJ&amp;hl=en" rel="me">Google Scholar</a></span></div>
 </footer>

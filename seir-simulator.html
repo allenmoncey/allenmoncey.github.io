@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=d24a5faf">
+<link rel="stylesheet" href="style.css?v=be6bdf3f">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
@@ -33,7 +33,7 @@
 <nav class="wrap nav" aria-label="Main">
 <a class="brand" href="index.html">Allen M. Varghese<span>.</span></a>
 <div class="nav-right">
-<ul class="navlinks" id="navlinks"><li><a href="work.html" aria-current="page">Work</a></li><li><a href="publications.html">Publications</a></li><li><a href="hardware.html">Hardware</a></li><li><a href="about.html">About</a></li><li><a href="news.html">News</a></li><li><a href="resume.html">Resume</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+<ul class="navlinks" id="navlinks"><li><a href="work.html" aria-current="page">Projects</a></li><li><a href="publications.html">Publications</a></li><li><a href="hardware.html">Hardware</a></li><li><a href="about.html">About</a></li><li><a href="news.html">News</a></li><li><a href="resume.html">Resume</a></li><li><a href="#contact">Contact</a></li></ul>
 <button class="theme-btn" type="button" aria-label="Switch to dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
 </div>
@@ -42,31 +42,39 @@
 <main id="main" class="wrap">
 <p class="crumb"><a href="work.html">← All projects</a></p>
 <header class="case-head">
-<p class="eyebrow">Simulation · Statistics</p>
 <h1>Two-variant COVID-19 epidemic simulator</h1>
 <p class="lead">My M.S. thesis: I extended our single-variant SIRTEM epidemic model to two COVID-19 variants, Delta and Omicron, with testing and vaccination, calibrated to reported data.</p>
-<figure class="fig fig-top" id="fig-1"><svg class="dia" viewBox="0 0 380 192" role="img" aria-label="Simplified model structure: susceptible people move to exposed, infected and recovered along two paths, one for Delta and one for Omicron."><rect x="6" y="76" width="52" height="40" rx="8"/><text x="32.0" y="101.0">S</text><path d="M60 88L104 52M95.2 54.1L104 52L100.2 60.2"/><path d="M60 104L104 140M100.2 131.8L104 140L95.2 137.9"/><rect x="106" y="32" width="58" height="40" rx="8"/><text x="135.0" y="57.0">E</text><rect x="202" y="32" width="58" height="40" rx="8"/><text x="231.0" y="57.0">I</text><rect x="298" y="32" width="58" height="40" rx="8"/><text x="327.0" y="57.0">R</text><rect x="106" y="120" width="58" height="40" rx="8"/><text x="135.0" y="145.0">E</text><rect x="202" y="120" width="58" height="40" rx="8"/><text x="231.0" y="145.0">I</text><rect x="298" y="120" width="58" height="40" rx="8"/><text x="327.0" y="145.0">R</text><path d="M166 52L200 52M191.9 48.1L200 52L191.9 55.9"/><path d="M262 52L296 52M287.9 48.1L296 52L287.9 55.9"/><path d="M166 140L200 140M191.9 136.1L200 140L191.9 143.9"/><path d="M262 140L296 140M287.9 136.1L296 140L287.9 143.9"/><text class="s" x="231" y="20">Delta</text><text class="s" x="231" y="180">Omicron</text></svg><figcaption><span class="fig-n">Fig. 1</span> Simplified structure of the two-variant model: susceptible (S), exposed (E), infected (I), recovered (R). Testing and vaccination are not drawn.</figcaption></figure>
-<dl class="tldr"><div><dt>Problem</dt><dd>Our SIRTEM model (ACM TSAS, 2022) simulated one COVID-19 variant, but Delta and Omicron circulated together.</dd></div><div><dt>What I built</dt><dd>For my M.S. thesis, I extended the model to two variants with testing and vaccination, in MATLAB, calibrated to reported data.</dd></div><div><dt>Result</dt><dd>Normalized error of about 0.28 for Delta and Omicron. I also co-authored the single-variant SIRTEM paper.</dd></div><div><dt>Why it matters</dt><dd>The same skills apply to production systems: simulate a process, calibrate it to data and test what-if scenarios.</dd></div></dl>
+<dl class="tldr"><div><dt>Problem</dt><dd>Our SIRTEM model (ACM TSAS, 2022) simulated one COVID-19 variant, but Delta and Omicron circulated together.</dd></div><div><dt>What I built</dt><dd>For my M.S. thesis, I extended the model to two variants with testing and vaccination, in MATLAB, calibrated to reported data.</dd></div><div><dt>Result</dt><dd>Normalized error of about 0.28 for Delta and Omicron. I also co-authored the single-variant SIRTEM paper.</dd></div></dl>
 <dl class="case-meta"><div><dt>Role</dt><dd>Model development, calibration, analytics</dd></div><div><dt>When</dt><dd>Dec 2020 – Jul 2022, ASU</dd></div><div><dt>Advisor</dt><dd>Dr. Giulia Pedrielli</dd></div></dl>
 </header>
+<section class="replay" data-replay aria-labelledby="replay-h">
+<h2 id="replay-h">Inside the epidemic model</h2>
+<p>Four steps from our SIRTEM paper, then what my thesis added.</p>
+<p class="tip">Curves are read from Figures 3, 7 and 19 of the <a href="https://doi.org/10.1145/3555310">SIRTEM paper</a> (Azad, Dodge, Varghese, Lee, Pedrielli, Candan &amp; Chowell-Puente, 2022), which I co-authored. Steps 1 and 5 show a simplified structure, without numbers.</p>
+</section>
 <div class="case-body">
 <article>
-<h2>The problem</h2>
+<h2>Results</h2>
+<div class="results"><div><strong>1 → 2</strong><span>variants: SIRTEM modeled one; my thesis models Delta and Omicron together</span></div><div><strong>≈ 0.28</strong><span>normalized error against reported data, Delta and Omicron</span></div><div><strong>ACM TSAS</strong><span>co-authored SIRTEM, the single-variant model (2022)</span></div></div>
+<p>The calibrated two-variant model reached a normalized error of about 0.28 against reported Delta and Omicron data.</p>
+<details class="more">
+<summary>Full details: method, figures and my role</summary>
+<h3>The problem</h3>
 <p>SIRTEM, the epidemic model in our ACM paper, simulated a single COVID-19 variant. But Delta and Omicron circulated at the same time, and decision makers needed to see how testing and vaccination policies would play out with both.</p>
 
-<h2>Approach</h2>
+<h3>Approach</h3>
 <ol class="flow">
 <li>Extend SIRTEM&rsquo;s SEIR structure (people move from susceptible to exposed, infected and recovered) from one variant to two, Delta and Omicron, with testing and vaccination, solved as delay differential equations in MATLAB.</li>
 <li>Calibrate the model to reported data with an autoregressive correction.</li>
 <li>Clean the data and check the fit visually with Tableau dashboards.</li>
 </ol>
 
-<h2>Results</h2>
-<div class="results"><div><strong>1 → 2</strong><span>variants: SIRTEM modeled one; my thesis models Delta and Omicron together</span></div><div><strong>≈ 0.28</strong><span>normalized error against reported data, Delta and Omicron</span></div><div><strong>ACM TSAS</strong><span>co-authored SIRTEM, the single-variant model (2022)</span></div></div>
-<p>The calibrated two-variant model reached a normalized error of about 0.28 against reported Delta and Omicron data.</p>
-
-<h2>My role</h2>
+<figure class="fig" id="fig-1"><svg class="dia" viewBox="0 0 380 192" role="img" aria-label="Simplified model structure: susceptible people move to exposed, infected and recovered along two paths, one for Delta and one for Omicron."><rect x="6" y="76" width="52" height="40" rx="8"/><text x="32.0" y="101.0">S</text><path d="M60 88L104 52M95.2 54.1L104 52L100.2 60.2"/><path d="M60 104L104 140M100.2 131.8L104 140L95.2 137.9"/><rect x="106" y="32" width="58" height="40" rx="8"/><text x="135.0" y="57.0">E</text><rect x="202" y="32" width="58" height="40" rx="8"/><text x="231.0" y="57.0">I</text><rect x="298" y="32" width="58" height="40" rx="8"/><text x="327.0" y="57.0">R</text><rect x="106" y="120" width="58" height="40" rx="8"/><text x="135.0" y="145.0">E</text><rect x="202" y="120" width="58" height="40" rx="8"/><text x="231.0" y="145.0">I</text><rect x="298" y="120" width="58" height="40" rx="8"/><text x="327.0" y="145.0">R</text><path d="M166 52L200 52M191.9 48.1L200 52L191.9 55.9"/><path d="M262 52L296 52M287.9 48.1L296 52L287.9 55.9"/><path d="M166 140L200 140M191.9 136.1L200 140L191.9 143.9"/><path d="M262 140L296 140M287.9 136.1L296 140L287.9 143.9"/><text class="s" x="231" y="20">Delta</text><text class="s" x="231" y="180">Omicron</text></svg><figcaption><span class="fig-n">Fig. 1</span> Simplified structure of the two-variant model: susceptible (S), exposed (E), infected (I), recovered (R). Testing and vaccination are not drawn.</figcaption></figure>
+<h3>Why it matters</h3>
+<p>The same skills apply to production systems: simulate a process, calibrate it to data and test what-if scenarios.</p>
+<h3>My role</h3>
 <p>I co-authored the single-variant SIRTEM paper. For my M.S. thesis I extended the model to two variants and built its calibration and data pipelines.</p>
+</details>
 </article>
 <aside class="side" aria-label="Project details">
 <div class="panel"><h3>Tools &amp; methods</h3><ul class="chips"><li>MATLAB</li><li>Delay differential equations</li><li>Time-series calibration</li><li>Tableau</li><li>Stochastic simulation</li></ul></div>
@@ -79,10 +87,24 @@
 <a href="sensor-codec.html">AI sensor compression for digital twins →</a>
 </nav>
 </main>
+<section class="contact" id="contact" aria-labelledby="contact-h">
+<div class="wrap">
+<h2 id="contact-h">Contact</h2>
+<p>I&rsquo;m looking for full-time roles from 2027, in industry and at national labs, anywhere in the US: applied or research scientist work in AI for engineering and manufacturing, simulation and digital twins validated against real data, metal additive manufacturing, and industrial/process engineering.</p>
+<div class="actions">
+<a class="btn" href="mailto:allen.moncey@gmail.com">Email me</a>
+<a class="btn" href="https://www.linkedin.com/in/allen-moncey-varghese-35aa01119" rel="me">LinkedIn</a>
+<a class="btn" href="https://scholar.google.com/citations?user=68sjyZgAAAAJ&amp;hl=en" rel="me">Google Scholar</a>
+<a class="btn" href="Allen_Moncey_Varghese_Resume.pdf" download>Download resume (PDF)</a>
+</div>
+</div>
+</section>
 <footer class="site-footer">
 <div class="wrap"><span>&copy; <span id="year">2026</span> Allen Moncey Varghese</span><span><a href="mailto:allen.moncey@gmail.com">allen.moncey@gmail.com</a> · <a href="https://www.linkedin.com/in/allen-moncey-varghese-35aa01119" rel="me">LinkedIn</a> · <a href="https://scholar.google.com/citations?user=68sjyZgAAAAJ&amp;hl=en" rel="me">Google Scholar</a></span></div>
 </footer>
 <script src="links.js?v=282bf112"></script>
 <script src="main.js?v=439633a7"></script>
+<script src="replay.js?v=996f0998"></script>
+<script src="replay-epidemic.js?v=a4c0621b"></script>
 </body>
 </html>
