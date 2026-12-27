@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=a8c5c99b">
+<link rel="stylesheet" href="style.css?v=d24a5faf">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
@@ -49,6 +49,17 @@
 <dl class="tldr"><div><dt>Problem</dt><dd>Burrs left when bandsaw teeth are milled cause early blade failure, and teeth were judged by eye.</dd></div><div><dt>What I built</dt><dd>Camera-based inspection that measures each tooth&rsquo;s front edge and scores it on a statistical control chart.</dd></div><div><dt>Result</dt><dd>One score per tooth, with a limit of 17.1. In 38 inspected teeth the scores ran from near 0 to over 1,200. The burred examples below scored 240 or more.</dd></div><div><dt>Why it matters</dt><dd>Turns a visual judgment into one number a plant can track. Built with The M.K. Morse Company and presented at NAMRC 53.</dd></div></dl>
 <dl class="case-meta"><div><dt>Role</dt><dd>Vision pipeline and monitoring method</dd></div><div><dt>Partner</dt><dd>The M.K. Morse Company</dd></div><div><dt>Presented</dt><dd>NAMRC 53 (2025)</dd></div></dl>
 </header>
+<section class="replay" aria-labelledby="replay-h">
+<p class="eyebrow">Replay</p>
+<h2 id="replay-h">From photo to score</h2>
+<p>Follow real teeth from the study through the six steps of the inspection.</p>
+<ol class="rp-steps"><li><button type="button">Photograph</button></li><li><button type="button">Cut out</button></li><li><button type="button">Trace</button></li><li><button type="button">Straighten</button></li><li><button type="button">Measure</button></li><li><button type="button">Score</button></li></ol>
+<div class="rp-stage"><canvas role="img" aria-label="Inspection replay"></canvas></div>
+<div class="rp-words"><h3 class="rp-title"></h3><p class="rp-say"></p></div>
+<div class="rp-pick" role="group" aria-label="Test tooth, by score"><span>Test tooth with score</span><button type="button" aria-pressed="false">7.6</button><button type="button" aria-pressed="false">9.5</button><button type="button" aria-pressed="false">15.7</button><button type="button" aria-pressed="false">240.4</button><button type="button" aria-pressed="false">342.3</button><button type="button" aria-pressed="true">739.3</button></div>
+<div class="rp-bar"><button class="btn primary rp-play" type="button">Play</button><input class="rp-seek" type="range" min="0" max="6" step="0.01" value="0" aria-label="Position in the replay"></div>
+<p class="tip">Pictures, edges and scores are read from the slides of Varghese, Iquebal, Tarr &amp; Rakurty, NAMRC 53 presentation (2025). Steps 1 to 4 show the slides&rsquo; example tooth. Its score isn&rsquo;t given there, so steps 5 and 6 use the six test teeth. The chart shows all 46 points on the slide.</p>
+</section>
 <section class="teeth" aria-labelledby="teeth-h">
 <p class="eyebrow">Try it</p>
 <h2 id="teeth-h">Would you reject this tooth?</h2>
@@ -107,5 +118,6 @@
 <script src="links.js?v=282bf112"></script>
 <script src="main.js?v=439633a7"></script>
 <script src="demos.js?v=6fc4d418"></script>
+<script src="tooth-replay.js?v=9f84c31e"></script>
 </body>
 </html>
