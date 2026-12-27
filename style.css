@@ -558,6 +558,18 @@ h1,h2,h3,.tagline,.eyebrow,.stat,.news p,.g-item figcaption{overflow-wrap:break-
 .resume li{max-width:100ch}
 .replay h2,.codec h2,.listen h2,.teeth h2{font-size:1.75rem}
 @media print{.resume-name{font-size:22pt;margin:0}}
-.g-media img[src*=pocketnc]{object-position:left}
 .resume .row{align-items:baseline}
 @media (min-width:56.3125em){.lead-card{grid-template-rows:1fr auto 1fr}.lead-card h3{align-self:end}}
+.g-media img[src*=pocketnc]{object-position:left}
+.g-media img[src*=meltio-cell]{object-position:50% 14%}
+.g-item .chips{margin-top:8px}
+.g-item .chips li{color:var(--ink)}
+.g-media:has(.dia){background:var(--panel-a);display:grid;place-items:center}
+.g-media img[src$=".png"]{object-fit:contain;background:#fff}
+.section-head h2{margin:0}
+.kit{margin:0 0 14px;font-size:0.875rem;line-height:1.45;display:grid;gap:4px}
+.kit div{display:grid;grid-template-columns:5rem 1fr;gap:8px}
+.kit dt{color:var(--accent-ink);font-weight:600}
+.kit dd{margin:0;color:var(--ink)}
+@media (min-width:56.3125em){.lead-card{grid-template-rows:1fr auto auto 1fr}}
+.g-media img[src*=meltio-space]{object-position:50% 62%}

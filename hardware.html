@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hardware | Allen Moncey Varghese</title>
-<meta name="description" content="The robot cell, CNC audio rig and vision inspection setup behind Allen Moncey Varghese's research.">
+<title>Hardware &amp; software | Allen Moncey Varghese</title>
+<meta name="description" content="The lab machines Allen Moncey Varghese works with, and the AI, vision and simulation software built on their data.">
 <meta name="author" content="Allen Moncey Varghese">
 <link rel="canonical" href="https://allenmoncey.github.io/hardware.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Allen Moncey Varghese">
-<meta property="og:title" content="Hardware | Allen Moncey Varghese">
-<meta property="og:description" content="The robot cell, CNC audio rig and vision inspection setup behind Allen Moncey Varghese's research.">
+<meta property="og:title" content="Hardware &amp; software | Allen Moncey Varghese">
+<meta property="og:description" content="The lab machines Allen Moncey Varghese works with, and the AI, vision and simulation software built on their data.">
 <meta property="og:url" content="https://allenmoncey.github.io/hardware.html">
 <meta property="og:image" content="https://allenmoncey.github.io/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=be6bdf3f">
+<link rel="stylesheet" href="style.css?v=9c905fe6">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
@@ -33,7 +33,7 @@
 <nav class="wrap nav" aria-label="Main">
 <a class="brand" href="index.html">Allen M. Varghese<span>.</span></a>
 <div class="nav-right">
-<ul class="navlinks" id="navlinks"><li><a href="work.html">Projects</a></li><li><a href="publications.html">Publications</a></li><li><a href="hardware.html" aria-current="page">Hardware</a></li><li><a href="about.html">About</a></li><li><a href="news.html">News</a></li><li><a href="resume.html">Resume</a></li><li><a href="#contact">Contact</a></li></ul>
+<ul class="navlinks" id="navlinks"><li><a href="work.html">Projects</a></li><li><a href="publications.html">Publications</a></li><li><a href="hardware.html" aria-current="page">Hardware &amp; software</a></li><li><a href="about.html">About</a></li><li><a href="news.html">News</a></li><li><a href="resume.html">Resume</a></li><li><a href="#contact">Contact</a></li></ul>
 <button class="theme-btn" type="button" aria-label="Switch to dark theme"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
 </div>
@@ -42,16 +42,28 @@
 <main id="main">
 <div class="wrap">
 <header class="case-head page-head">
-<h1>Hardware</h1>
-<p class="lead">The machines and rigs behind the data: where the sensor signals, images and printed parts come from.</p>
+<h1>Hardware &amp; software</h1>
+<p class="lead">The machines my data comes from, and the software I build and use.</p>
 </header>
 </div>
 
-<section class="section wrap first" id="lab">
+<section class="section wrap first" id="lab" aria-labelledby="hw-h">
+<div class="section-head"><h2 id="hw-h">Hardware</h2></div>
 <div class="gallery">
-<figure class="g-item"><div class="g-media"><img src="images/meltio-fanuc-cell.jpg" width="723" height="639" alt="Yellow FANUC R-1000iA/80F robot carrying a Meltio wire-laser deposition head over a yellow two-axis positioner in the lab." loading="lazy" decoding="async"></div><figcaption><strong>Metal 3D printing cell</strong><span>Meltio wire-laser DED head on a FANUC R-1000iA/80F with a 2-axis positioner. <a href="meltio-robotics.html">Project →</a></span><small>Photo: NAMRC 54 presentation (2026).</small></figcaption></figure>
-<figure class="g-item"><div class="g-media"><img src="images/pocketnc-setup.jpg" width="1042" height="480" alt="Pocket NC desktop CNC inside its enclosure, with the microphone, milling head, wood workpiece and base plate labeled." loading="lazy" decoding="async"></div><figcaption><strong>CNC audio rig</strong><span>Desktop CNC mill with a microphone in the enclosure, used to record my 4-hour machining-audio dataset. <a href="machining-doe.html">Project →</a></span><small>Figure 5, Varghese, Starly &amp; Iquebal, <a href="https://doi.org/10.1016/j.mfglet.2025.06.166"><em>Manufacturing Letters</em> 44 (2025)</a>, CC BY-NC-ND 4.0.</small></figcaption></figure>
-<figure class="g-item"><div class="g-media"><img src="images/bandsaw-rig.jpg" width="970" height="1049" alt="Inspection rig with a monochrome camera and telecentric lens above a bandsaw blade, with a bar light and a back light." loading="lazy" decoding="async"></div><figcaption><strong>Vision inspection rig</strong><span>Telecentric camera and lighting for scoring bandsaw teeth, built with The M.K. Morse Company. <a href="tooth-inspection.html">Project →</a></span><small>Photo: NAMRC 53 presentation (2025).</small></figcaption></figure>
+<figure class="g-item"><div class="g-media"><img src="images/meltio-cell-robot.jpg" width="1400" height="1412" alt="Yellow FANUC robot holding a black Meltio wire-laser head above a steel plate with three small printed blocks, on a yellow two-axis positioner." loading="lazy" decoding="async"></div><figcaption><strong>Metal 3D printing cell</strong><span>Meltio wire-laser DED head on a FANUC R-1000iA/80F with a 2-axis positioner. <a href="meltio-robotics.html">Project&nbsp;→</a></span></figcaption></figure>
+<figure class="g-item"><div class="g-media"><img src="images/pocketnc-rig.jpg" width="1600" height="907" alt="Pocket NC desktop CNC mill seen from above, with a wood block on the plate and a small microphone clipped to the wall of its enclosure." loading="lazy" decoding="async"></div><figcaption><strong>CNC audio rig</strong><span>Desktop CNC mill with a microphone in the enclosure, used to record my 4-hour machining-audio dataset. <a href="machining-doe.html">Project&nbsp;→</a></span></figcaption></figure>
+<figure class="g-item"><div class="g-media"><img src="images/bandsaw-rig.jpg" width="970" height="1049" alt="Inspection rig with a monochrome camera and telecentric lens above a bandsaw blade, with a bar light and a back light." loading="lazy" decoding="async"></div><figcaption><strong>Vision inspection rig</strong><span>Telecentric camera and lighting for scoring bandsaw teeth, built with The M.K. Morse Company. <a href="tooth-inspection.html">Project&nbsp;→</a></span><small>Photo: NAMRC 53 presentation (2025).</small></figcaption></figure>
+</div>
+</section>
+<section class="section wrap" id="software" aria-labelledby="sw-h">
+<div class="section-head"><h2 id="sw-h">Software</h2></div>
+<div class="gallery">
+<figure class="g-item"><div class="g-media"><img src="images/cards/token-demo.jpg" width="766" height="428" alt="Machine sound, the numbers sent in its place, and the sound rebuilt from them." loading="lazy" decoding="async"></div><figcaption><strong>Sensor compression model</strong><span>Shrinks machine sound to a short list of numbers, then rebuilds it for the digital twin. <a href="sensor-codec.html">Project&nbsp;→</a></span><ul class="chips"><li>Python</li><li>PyTorch</li><li>VQ-VAE</li></ul></figcaption></figure>
+<figure class="g-item"><div class="g-media"><img src="images/cards/audio-autoencoder.png" width="760" height="428" alt="Plot of real and rebuilt machine audio, closely overlapping." loading="lazy" decoding="async"></div><figcaption><strong>Machine sound autoencoder</strong><span>Learns loudness and timing together to rebuild CNC machine sound. <a href="audio-autoencoder.html">Project&nbsp;→</a></span><ul class="chips"><li>Python</li><li>PyTorch</li><li>Complex STFT</li></ul></figcaption></figure>
+<figure class="g-item"><div class="g-media"><img src="images/bandsaw-t2-chart.png" width="1600" height="960" alt="Control chart with one score per saw tooth and a dashed limit line at 17.1." loading="lazy" decoding="async"></div><figcaption><strong>Saw tooth inspection</strong><span>Takes a picture of the teeth, measures each front edge and scores it, in under 10 ms. <a href="tooth-inspection.html">Project&nbsp;→</a></span><ul class="chips"><li>Python</li><li>OpenCV</li><li>Hotelling T²</li></ul></figcaption></figure>
+<figure class="g-item"><div class="g-media"><img src="images/meltio-space.jpg" width="1100" height="1141" alt="Meltio Space on a monitor, showing a 3D model of the robot, laser head and positioner." loading="lazy" decoding="async"></div><figcaption><strong>Metal printing software</strong><span>The design and print software I use for the metal 3D printing cell. <a href="meltio-robotics.html">Project&nbsp;→</a></span><ul class="chips"><li>Meltio Space</li><li>Fusion 360</li></ul></figcaption></figure>
+<figure class="g-item"><div class="g-media"><svg class="dia" viewBox="0 0 380 192" role="img" aria-label="Workflow: machining-center model in Fusion 360, imported into Unreal Engine 5.1, then used for tool-failure scenarios in VR."><rect x="6" y="60" width="104" height="72" rx="8"/><text x="58.0" y="93.0">CAD model</text><text class="s" x="58.0" y="111.0">Fusion 360</text><path d="M112 96L134 96M125.9 92.1L134 96L125.9 99.9"/><rect x="136" y="60" width="108" height="72" rx="8"/><text x="190.0" y="93.0">Live scene</text><text class="s" x="190.0" y="111.0">Unreal 5.1</text><path d="M246 96L268 96M259.9 92.1L268 96L259.9 99.9"/><rect x="270" y="60" width="104" height="72" rx="8"/><text x="322.0" y="93.0">Tool failure</text><text class="s" x="322.0" y="111.0">in VR</text></svg></div><figcaption><strong>Machining digital twin</strong><span>Puts CAD models of machining centers into virtual reality to study tool failures. <a href="digital-twin.html">Project&nbsp;→</a></span><ul class="chips"><li>Unreal Engine 5.1</li><li>Fusion 360</li><li>VR</li></ul></figcaption></figure>
+<figure class="g-item"><div class="g-media"><svg class="dia" viewBox="0 0 380 192" role="img" aria-label="Simplified model structure: susceptible people move to exposed, infected and recovered along two paths, one for Delta and one for Omicron."><rect x="6" y="76" width="52" height="40" rx="8"/><text x="32.0" y="101.0">S</text><path d="M60 88L104 52M95.2 54.1L104 52L100.2 60.2"/><path d="M60 104L104 140M100.2 131.8L104 140L95.2 137.9"/><rect x="106" y="32" width="58" height="40" rx="8"/><text x="135.0" y="57.0">E</text><rect x="202" y="32" width="58" height="40" rx="8"/><text x="231.0" y="57.0">I</text><rect x="298" y="32" width="58" height="40" rx="8"/><text x="327.0" y="57.0">R</text><rect x="106" y="120" width="58" height="40" rx="8"/><text x="135.0" y="145.0">E</text><rect x="202" y="120" width="58" height="40" rx="8"/><text x="231.0" y="145.0">I</text><rect x="298" y="120" width="58" height="40" rx="8"/><text x="327.0" y="145.0">R</text><path d="M166 52L200 52M191.9 48.1L200 52L191.9 55.9"/><path d="M262 52L296 52M287.9 48.1L296 52L287.9 55.9"/><path d="M166 140L200 140M191.9 136.1L200 140L191.9 143.9"/><path d="M262 140L296 140M287.9 136.1L296 140L287.9 143.9"/><text class="s" x="231" y="20">Delta</text><text class="s" x="231" y="180">Omicron</text></svg></div><figcaption><strong>Epidemic simulator</strong><span>Runs two COVID-19 variants side by side, with testing and vaccination. <a href="seir-simulator.html">Project&nbsp;→</a></span><ul class="chips"><li>MATLAB</li><li>Delay differential equations</li><li>Tableau</li></ul></figcaption></figure>
 </div>
 </section>
 </main>
