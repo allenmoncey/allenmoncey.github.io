@@ -12,7 +12,7 @@
 <meta property="og:title" content="Vision inspection of bandsaw teeth with M.K. Morse | Allen Moncey Varghese">
 <meta property="og:description" content="A machine-vision method, built with The M.K. Morse Company, that extracts bandsaw tooth front-edge profiles and flags defective teeth with a Hotelling T-squared control chart. Presented at NAMRC 53 (2025).">
 <meta property="og:url" content="https://allenmoncey.github.io/tooth-inspection.html">
-<meta property="og:image" content="https://allenmoncey.github.io/og-image.png">
+<meta property="og:image" content="https://allenmoncey.github.io/images/share/tooth-inspection.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=d6aa296c">
+<link rel="stylesheet" href="style.css?v=112c47b6">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
@@ -46,6 +46,7 @@
 <p class="lead">Camera-based inspection that measures each saw tooth&rsquo;s front edge and flags defective teeth on a statistical control chart. Built with M.K. Morse; presented at NAMRC 53.</p>
 <div class="split"><figure class="fig" id="fig-1"><a href="images/bandsaw-inspection-setup.jpg?v=2"><img src="images/bandsaw-rig.jpg" width="970" height="1049" alt="Black camera with a telecentric lens pointing down at a bandsaw blade, with a bar light beside it and a flat back light underneath." decoding="async"></a><figcaption><span class="fig-n">Fig. 1</span> The inspection rig: a 16 MP monochrome camera with a telecentric lens above the blade, a bar light beside it and a back light below. Select the photo for the labeled version. Photo from Varghese, Iquebal, Tarr &amp; Rakurty, NAMRC 53 presentation (2025).</figcaption></figure><dl class="tldr"><div><dt>Problem</dt><dd>Burrs left when bandsaw teeth are milled cause early blade failure, and teeth were judged by eye.</dd></div><div><dt>What I built</dt><dd>Camera-based inspection that measures each tooth&rsquo;s front edge and scores it on a statistical control chart.</dd></div><div><dt>Result</dt><dd>One score per tooth, with a limit of 17.1. In 38 inspected teeth the scores ran from near 0 to over 1,200. The burred examples below scored 240 or more.</dd></div></dl></div>
 <dl class="case-meta"><div><dt>Role</dt><dd>Vision pipeline and monitoring method</dd></div><div><dt>Partner</dt><dd>The M.K. Morse Company</dd></div><div><dt>Presented</dt><dd>NAMRC 53 (2025)</dd></div></dl>
+<dl class="case-meta case-kit"><div><dt>Hardware</dt><dd>16 MP camera, telecentric lens, bar and back lights</dd></div><div><dt>Software</dt><dd>Python, OpenCV</dd></div></dl>
 </header>
 <section class="replay" aria-labelledby="replay-h">
 <h2 id="replay-h">From photo to score</h2>

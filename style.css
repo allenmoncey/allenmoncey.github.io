@@ -583,3 +583,9 @@ h1,h2,h3,.tagline,.eyebrow,.stat,.news p,.g-item figcaption{overflow-wrap:break-
 @media (min-width:40.0625em) and (max-width:56.25em){#work .card:last-child,#software .g-item:last-child{grid-column:1/-1}#software .gallery{grid-template-columns:1fr 1fr}#software .g-item:last-child .g-media{aspect-ratio:3.2}}
 #work .card-pic img[src*=machining-doe]{object-position:50% 75%}
 @media (min-width:40.0625em){.card-pic,.g-media:has(.dia){grid-template-rows:100%}.g-media .dia{position:absolute;inset:0;height:100%;padding:12px}}
+/* one more consistency pass */
+.section-head{display:block}.section-head p{margin-top:8px;max-width:none}
+.split{align-items:start}
+.case-head .case-kit{margin-top:8px}
+.card .result{text-wrap:balance}
+.card:not(.lead-card){padding-bottom:16px}
