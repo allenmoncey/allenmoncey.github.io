@@ -58,6 +58,16 @@
     }, { threshold: .5 });
     clips.forEach(function (v) { seen.observe(v); });
   }
+  // A looping clip gets a pause button.
+  document.querySelectorAll('.film-btn').forEach(function (b) {
+    var v = b.parentNode.querySelector('video');
+    function name() { b.textContent = v.paused ? 'Play' : 'Pause'; }
+    v.addEventListener('play', name);
+    v.addEventListener('pause', name);
+    b.addEventListener('click', function () { if (v.paused) v.play().catch(function () {}); else v.pause(); });
+    name();
+    b.hidden = false;
+  });
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 })();

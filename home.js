@@ -141,7 +141,7 @@
   }
 
   // --- Hero wave: the solid line is the machine, the dashed twin follows it ---
-  var hero = document.querySelector('.hero-panel');
+  var hero = document.querySelector('.opening');
   var a = hero && hero.querySelector('.w-machine'), b = hero && hero.querySelector('.w-twin');
   if (a && b && !still.matches) {
     var m = { x: 600, amp: 0 }, tw = { x: 600, amp: 0 }, want = { x: 600, amp: 0 };
